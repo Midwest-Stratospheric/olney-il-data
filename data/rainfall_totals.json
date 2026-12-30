@@ -1,0 +1,30 @@
+{
+  "note": "Totals sum reported daily precipitation only. Missing days are not filled in.",
+  "cocorahs_olney_1_5_ne": {
+    "station_id": "US1ILRC0006",
+    "last_7_days": {
+      "total_in": 0.9,
+      "days_with_data": 2,
+      "last_date": "2026-12-24"
+    },
+    "last_30_days": {
+      "total_in": 3.9,
+      "days_with_data": 24,
+      "last_date": "2026-12-24"
+    },
+    "year_to_date": {
+      "total_in": 40.66,
+      "days_with_data": 337,
+      "last_date": "2026-12-24"
+    }
+  },
+  "olney_2s": {
+    "station_id": "USC00116446",
+    "note": "GHCN-Daily record for this station currently ends 2026-07-07.",
+    "year_to_date": {
+      "total_in": 25.25,
+      "days_with_data": 182,
+      "last_date": "2026-07-07"
+    }
+  }
+}

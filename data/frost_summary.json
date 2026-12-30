@@ -1,0 +1,11 @@
+{
+  "station_id": "USC00116446",
+  "station_name": "OLNEY 2 S, IL US",
+  "period": "1991-2020",
+  "method": "Last spring date and first fall date with daily minimum temperature at or below the threshold, from GHCN-Daily. Median month-day across 1991-2020.",
+  "median_last_spring_frost_32f": "04-10",
+  "median_first_fall_frost_32f": "10-19",
+  "median_last_spring_freeze_28f": "04-02",
+  "median_first_fall_freeze_28f": "11-02",
+  "years_used": 30
+}
