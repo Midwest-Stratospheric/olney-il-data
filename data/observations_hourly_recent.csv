@@ -1,5 +1,4 @@
 station_id,station_name,valid_utc,temperature_f,dewpoint_f,relative_humidity_pct,wind_direction_deg,wind_mph,wind_gust_mph,precip_1h_in,altimeter_inhg,visibility_mi,sky_cover,weather_codes
-KOLY,Olney-Noble Airport,2026-10-31T22:10:00Z,68.4,48.2,48.5,80,6.9,,0,30.27,10,SCT,
 KOLY,Olney-Noble Airport,2026-10-31T22:30:00Z,67,48.2,50.9,60,6.9,,0,30.27,10,BKN,
 KOLY,Olney-Noble Airport,2026-10-31T22:50:00Z,66.2,48.2,52.3,80,10.4,,0,30.25,10,BKN,
 KOLY,Olney-Noble Airport,2026-10-31T23:10:00Z,66.2,48,51.9,60,8.1,,0,30.27,10,SCT,
@@ -4266,3 +4265,4 @@ KOLY,Olney-Noble Airport,2026-12-30T20:35:00Z,36.7,36.7,100,160,3.5,,0,30.3,10,C
 KOLY,Olney-Noble Airport,2026-12-30T20:55:00Z,36.5,36.5,100,150,3.5,,0,30.3,7,CLR,
 KOLY,Olney-Noble Airport,2026-12-30T21:15:00Z,36.3,36.3,100,190,4.6,,0,30.3,10,CLR,
 KOLY,Olney-Noble Airport,2026-12-30T21:35:00Z,35.4,35.4,100,210,4.6,,0,30.31,5,CLR,
+KOLY,Olney-Noble Airport,2026-12-30T21:55:00Z,34,34,100,180,4.6,,0,30.3,4,CLR,

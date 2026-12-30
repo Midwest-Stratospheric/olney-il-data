@@ -4,7 +4,7 @@
   "periods": [
     {
       "name": "This Afternoon",
-      "start": "2026-12-30T15:00:00-06:00",
+      "start": "2026-12-30T16:00:00-06:00",
       "end": "2026-12-30T18:00:00-06:00",
       "is_daytime": true,
       "temperature_f": 42,
