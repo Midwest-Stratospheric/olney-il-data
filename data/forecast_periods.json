@@ -1,30 +1,18 @@
 {
-  "updated": "2026-12-30T18:26:14+00:00",
+  "updated": "2026-12-31T02:21:22+00:00",
   "grid": "ILX/104,10",
   "periods": [
     {
-      "name": "This Afternoon",
-      "start": "2026-12-30T16:00:00-06:00",
-      "end": "2026-12-30T18:00:00-06:00",
-      "is_daytime": true,
-      "temperature_f": 42,
-      "wind_speed": "0 mph",
-      "wind_direction": "",
-      "precip_probability_pct": 0,
-      "short_forecast": "Partly Sunny",
-      "detailed_forecast": "Partly sunny. High near 42, with temperatures falling to around 37 in the afternoon. Wind around 0 mph."
-    },
-    {
       "name": "Tonight",
-      "start": "2026-12-30T18:00:00-06:00",
+      "start": "2026-12-30T20:00:00-06:00",
       "end": "2026-12-31T06:00:00-06:00",
       "is_daytime": false,
-      "temperature_f": 26,
-      "wind_speed": "2 mph",
+      "temperature_f": 27,
+      "wind_speed": "3 mph",
       "wind_direction": "SSE",
       "precip_probability_pct": 0,
-      "short_forecast": "Mostly Cloudy then Areas Of Fog",
-      "detailed_forecast": "Areas of fog after midnight. Mostly cloudy, with a low around 26. South southeast wind around 2 mph."
+      "short_forecast": "Widespread Fog then Widespread Freezing Fog",
+      "detailed_forecast": "Widespread fog and widespread freezing fog before 9pm, then widespread freezing fog and areas of fog. Mostly cloudy, with a low around 27. South southeast wind around 3 mph."
     },
     {
       "name": "Thursday",
@@ -35,8 +23,8 @@
       "wind_speed": "3 to 10 mph",
       "wind_direction": "SSE",
       "precip_probability_pct": 1,
-      "short_forecast": "Areas Of Fog then Mostly Sunny",
-      "detailed_forecast": "Areas of fog before 10am. Mostly sunny, with a high near 47. South southeast wind 3 to 10 mph, with gusts as high as 17 mph."
+      "short_forecast": "Patchy Fog then Mostly Sunny",
+      "detailed_forecast": "Patchy fog before 8am. Mostly sunny, with a high near 47. South southeast wind 3 to 10 mph, with gusts as high as 17 mph."
     },
     {
       "name": "Thursday Night",
@@ -96,7 +84,7 @@
       "wind_direction": "E",
       "precip_probability_pct": 15,
       "short_forecast": "Mostly Cloudy then Slight Chance Light Rain",
-      "detailed_forecast": "A slight chance of rain after midnight. Mostly cloudy, with a low around 40."
+      "detailed_forecast": "A slight chance of rain after midnight. Mostly cloudy, with a low around 40. East wind 6 to 10 mph, with gusts as high as 17 mph."
     },
     {
       "name": "Sunday",
@@ -120,7 +108,7 @@
       "wind_direction": "SE",
       "precip_probability_pct": 89,
       "short_forecast": "Light Rain",
-      "detailed_forecast": "Rain. Mostly cloudy, with a low around 45."
+      "detailed_forecast": "Rain. Mostly cloudy, with a low around 45. Chance of precipitation is 90%."
     },
     {
       "name": "Monday",
@@ -169,6 +157,18 @@
       "precip_probability_pct": 37,
       "short_forecast": "Chance Light Rain",
       "detailed_forecast": "A chance of rain. Mostly cloudy, with a low around 42."
+    },
+    {
+      "name": "Wednesday",
+      "start": "2027-01-06T06:00:00-06:00",
+      "end": "2027-01-06T18:00:00-06:00",
+      "is_daytime": true,
+      "temperature_f": 52,
+      "wind_speed": "2 to 6 mph",
+      "wind_direction": "SW",
+      "precip_probability_pct": 36,
+      "short_forecast": "Chance Light Rain",
+      "detailed_forecast": "A chance of rain. Partly sunny, with a high near 52."
     }
   ]
 }

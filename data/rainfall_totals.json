@@ -3,19 +3,19 @@
   "cocorahs_olney_1_5_ne": {
     "station_id": "US1ILRC0006",
     "last_7_days": {
-      "total_in": 0.9,
-      "days_with_data": 2,
-      "last_date": "2026-12-24"
+      "total_in": 1.05,
+      "days_with_data": 6,
+      "last_date": "2026-12-28"
     },
     "last_30_days": {
-      "total_in": 3.9,
-      "days_with_data": 24,
-      "last_date": "2026-12-24"
+      "total_in": 4.05,
+      "days_with_data": 28,
+      "last_date": "2026-12-28"
     },
     "year_to_date": {
-      "total_in": 40.66,
-      "days_with_data": 337,
-      "last_date": "2026-12-24"
+      "total_in": 40.81,
+      "days_with_data": 341,
+      "last_date": "2026-12-28"
     }
   },
   "olney_2s": {

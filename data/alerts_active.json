@@ -3,7 +3,21 @@
     "latitude": 38.7306,
     "longitude": -88.0853
   },
-  "retrieved_utc": "2026-12-30T22:12:57Z",
-  "count": 0,
-  "alerts": []
+  "retrieved_utc": "2026-12-31T02:45:40Z",
+  "count": 1,
+  "alerts": [
+    {
+      "event": "Dense Fog Advisory",
+      "headline": "Dense Fog Advisory issued December 30 at 5:52PM CST until December 31 at 9:00AM CST by NWS Lincoln IL",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "certainty": "Likely",
+      "onset": "2026-12-30T18:00:00-06:00",
+      "ends": "2026-12-31T09:00:00-06:00",
+      "area": "Christian; Macon; Moultrie; Douglas; Coles; Edgar; Shelby; Cumberland; Clark; Effingham; Jasper; Crawford; Clay; Richland; Lawrence",
+      "sender": "NWS Lincoln IL",
+      "description": "* WHAT...Areas of dense fog, with visibility one quarter mile or\nless.\n\n* WHERE...Portions of east central and southeast Illinois, primarily\nnear and south of a Taylorville to Paris line.\n\n* WHEN...Until 9 AM CST Thursday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Where temperatures are below freezing, slick\nspots will occur on bridges, overpasses, and elevated untreated\nsurfaces.",
+      "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you."
+    }
+  ]
 }

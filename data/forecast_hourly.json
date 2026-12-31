@@ -2,143 +2,99 @@
   "grid": "ILX/104,10",
   "hours": [
     {
-      "start": "2026-12-30T16:00:00-06:00",
-      "temperature_f": 39,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 73,
-      "dewpoint_f": 31.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Partly Sunny"
-    },
-    {
-      "start": "2026-12-30T17:00:00-06:00",
-      "temperature_f": 37,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 72,
+      "start": "2026-12-30T20:00:00-06:00",
+      "temperature_f": 29,
+      "wind_mph": 1.0,
+      "wind_speed_text": "1 mph",
+      "wind_direction": "SE",
+      "relative_humidity_pct": 100,
       "dewpoint_f": 29.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Partly Sunny"
-    },
-    {
-      "start": "2026-12-30T18:00:00-06:00",
-      "temperature_f": 35,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 75,
-      "dewpoint_f": 28.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Mostly Clear"
-    },
-    {
-      "start": "2026-12-30T19:00:00-06:00",
-      "temperature_f": 32,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 82,
-      "dewpoint_f": 27.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Partly Cloudy"
-    },
-    {
-      "start": "2026-12-30T20:00:00-06:00",
-      "temperature_f": 30,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 85,
-      "dewpoint_f": 26.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Partly Cloudy"
+      "short_forecast": "Widespread Fog"
     },
     {
       "start": "2026-12-30T21:00:00-06:00",
-      "temperature_f": 29,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 88,
-      "dewpoint_f": 26.0,
+      "temperature_f": 28,
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
+      "wind_direction": "SE",
+      "relative_humidity_pct": 100,
+      "dewpoint_f": 28.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Partly Cloudy"
+      "short_forecast": "Widespread Freezing Fog"
     },
     {
       "start": "2026-12-30T22:00:00-06:00",
       "temperature_f": 28,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 88,
-      "dewpoint_f": 25.0,
+      "wind_mph": 1.0,
+      "wind_speed_text": "1 mph",
+      "wind_direction": "SE",
+      "relative_humidity_pct": 100,
+      "dewpoint_f": 28.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Partly Cloudy"
+      "short_forecast": "Widespread Freezing Fog"
     },
     {
       "start": "2026-12-30T23:00:00-06:00",
-      "temperature_f": 29,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 88,
-      "dewpoint_f": 26.0,
+      "temperature_f": 27,
+      "wind_mph": 1.0,
+      "wind_speed_text": "1 mph",
+      "wind_direction": "SE",
+      "relative_humidity_pct": 100,
+      "dewpoint_f": 27.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Partly Cloudy"
+      "short_forecast": "Widespread Freezing Fog"
     },
     {
       "start": "2026-12-31T00:00:00-06:00",
       "temperature_f": 28,
-      "wind_mph": 1.0,
-      "wind_speed_text": "1 mph",
-      "wind_direction": "S",
-      "relative_humidity_pct": 88,
-      "dewpoint_f": 25.0,
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
+      "wind_direction": "SSE",
+      "relative_humidity_pct": 100,
+      "dewpoint_f": 28.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Patchy Fog"
+      "short_forecast": "Widespread Freezing Fog"
     },
     {
       "start": "2026-12-31T01:00:00-06:00",
-      "temperature_f": 28,
-      "wind_mph": 1.0,
-      "wind_speed_text": "1 mph",
+      "temperature_f": 29,
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
       "wind_direction": "S",
       "relative_humidity_pct": 88,
-      "dewpoint_f": 25.0,
+      "dewpoint_f": 26.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Patchy Fog"
+      "short_forecast": "Areas Of Freezing Fog"
     },
     {
       "start": "2026-12-31T02:00:00-06:00",
       "temperature_f": 28,
-      "wind_mph": 1.0,
-      "wind_speed_text": "1 mph",
-      "wind_direction": "SSE",
-      "relative_humidity_pct": 88,
-      "dewpoint_f": 25.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Areas Of Fog"
-    },
-    {
-      "start": "2026-12-31T03:00:00-06:00",
-      "temperature_f": 28,
-      "wind_mph": 1.0,
-      "wind_speed_text": "1 mph",
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
       "wind_direction": "S",
       "relative_humidity_pct": 92,
       "dewpoint_f": 26.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Areas Of Fog"
+      "short_forecast": "Widespread Freezing Fog"
     },
     {
-      "start": "2026-12-31T04:00:00-06:00",
+      "start": "2026-12-31T03:00:00-06:00",
       "temperature_f": 28,
       "wind_mph": 2.0,
       "wind_speed_text": "2 mph",
       "wind_direction": "S",
+      "relative_humidity_pct": 92,
+      "dewpoint_f": 26.0,
+      "precip_probability_pct": 0,
+      "short_forecast": "Areas Of Freezing Fog"
+    },
+    {
+      "start": "2026-12-31T04:00:00-06:00",
+      "temperature_f": 28,
+      "wind_mph": 3.0,
+      "wind_speed_text": "3 mph",
+      "wind_direction": "SSE",
       "relative_humidity_pct": 92,
       "dewpoint_f": 26.0,
       "precip_probability_pct": 0,
@@ -147,24 +103,24 @@
     {
       "start": "2026-12-31T05:00:00-06:00",
       "temperature_f": 28,
-      "wind_mph": 2.0,
-      "wind_speed_text": "2 mph",
+      "wind_mph": 3.0,
+      "wind_speed_text": "3 mph",
       "wind_direction": "SSE",
-      "relative_humidity_pct": 92,
-      "dewpoint_f": 26.0,
+      "relative_humidity_pct": 88,
+      "dewpoint_f": 25.0,
       "precip_probability_pct": 0,
       "short_forecast": "Areas Of Fog"
     },
     {
       "start": "2026-12-31T06:00:00-06:00",
-      "temperature_f": 27,
+      "temperature_f": 28,
       "wind_mph": 3.0,
       "wind_speed_text": "3 mph",
       "wind_direction": "SSE",
-      "relative_humidity_pct": 96,
+      "relative_humidity_pct": 92,
       "dewpoint_f": 26.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Areas Of Fog"
+      "short_forecast": "Patchy Fog"
     },
     {
       "start": "2026-12-31T07:00:00-06:00",
@@ -175,7 +131,7 @@
       "relative_humidity_pct": 92,
       "dewpoint_f": 26.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Areas Of Fog"
+      "short_forecast": "Patchy Fog"
     },
     {
       "start": "2026-12-31T08:00:00-06:00",
@@ -186,7 +142,7 @@
       "relative_humidity_pct": 92,
       "dewpoint_f": 27.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Patchy Fog"
+      "short_forecast": "Sunny"
     },
     {
       "start": "2026-12-31T09:00:00-06:00",
@@ -197,7 +153,7 @@
       "relative_humidity_pct": 85,
       "dewpoint_f": 30.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Patchy Fog"
+      "short_forecast": "Mostly Sunny"
     },
     {
       "start": "2026-12-31T10:00:00-06:00",
@@ -1716,6 +1672,50 @@
       "dewpoint_f": 43.0,
       "precip_probability_pct": 30,
       "short_forecast": "Chance Light Rain"
+    },
+    {
+      "start": "2027-01-06T04:00:00-06:00",
+      "temperature_f": 43,
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
+      "wind_direction": "S",
+      "relative_humidity_pct": 96,
+      "dewpoint_f": 42.0,
+      "precip_probability_pct": 30,
+      "short_forecast": "Chance Light Rain"
+    },
+    {
+      "start": "2027-01-06T05:00:00-06:00",
+      "temperature_f": 43,
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
+      "wind_direction": "SSW",
+      "relative_humidity_pct": 93,
+      "dewpoint_f": 41.0,
+      "precip_probability_pct": 30,
+      "short_forecast": "Chance Light Rain"
+    },
+    {
+      "start": "2027-01-06T06:00:00-06:00",
+      "temperature_f": 43,
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
+      "wind_direction": "SSW",
+      "relative_humidity_pct": 93,
+      "dewpoint_f": 41.0,
+      "precip_probability_pct": 24,
+      "short_forecast": "Slight Chance Light Rain"
+    },
+    {
+      "start": "2027-01-06T07:00:00-06:00",
+      "temperature_f": 44,
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
+      "wind_direction": "SSW",
+      "relative_humidity_pct": 93,
+      "dewpoint_f": 42.0,
+      "precip_probability_pct": 24,
+      "short_forecast": "Slight Chance Light Rain"
     }
   ]
 }

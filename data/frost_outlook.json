@@ -3,10 +3,10 @@
   "nights": [
     {
       "name": "Tonight",
-      "start": "2026-12-30T18:00:00-06:00",
-      "low_f": 26,
+      "start": "2026-12-30T20:00:00-06:00",
+      "low_f": 27,
       "risk": "hard freeze possible",
-      "short_forecast": "Mostly Cloudy then Areas Of Fog"
+      "short_forecast": "Widespread Fog then Widespread Freezing Fog"
     },
     {
       "name": "Thursday Night",

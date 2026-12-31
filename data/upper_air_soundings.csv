@@ -14,3 +14,4 @@ station_id,station_name,sounding_utc,showalter_index,lifted_index,sweat_index,k_
 74560,"KILX Lincoln, IL",2026-12-29T12:00Z,8.8,11.5,10.5,11.1,42.1,0,0,7.3,952
 74560,"KILX Lincoln, IL",2026-12-30T00:00Z,9.9,10.8,11.8,8.8,40.6,0,0,7.8,865
 74560,"KILX Lincoln, IL",2026-12-30T12:00Z,14.5,15.7,32.9,-4.1,29.3,0,0,6.2,572
+74560,"KILX Lincoln, IL",2026-12-31T00:00Z,14.6,16.8,28.5,-4.9,30.5,0,0,6.5,1153
