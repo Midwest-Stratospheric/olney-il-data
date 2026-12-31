@@ -51,7 +51,7 @@ configs:
 
 Ongoing local dataset for Olney, Illinois and Richland County, published by Aerostratospheric.
 
-- Live page: https://www.midwestsds.com/olney-data.html
+- Live page: https://www.aerostratospheric.com/olney-data.html
 - Code, collector, and full files: https://github.com/Midwest-Stratospheric/olney-il-data
 
 The dataset includes airport observations and history, cooperative climate history back to 1893, 1991-2020 normals, CoCoRaHS precipitation, NASA POWER soil moisture, soil temperature, and evapotranspiration, Richland County drought, nearby air quality, the Olney UV index forecast, USGS river gauges, growing degree days, frost dates, severe weather alerts, storm reports, sun and moon times, upper-air indices from KILX, and USDA county crop estimates.

@@ -31,7 +31,7 @@ DATA.mkdir(exist_ok=True)
 OLNEY_LAT = 38.7306
 OLNEY_LON = -88.0853
 CT = ZoneInfo("America/Chicago")
-UA = "AerostratosphericOlneyData/1.0 (https://www.midwestsds.com/olney-data.html; open dataset collector)"
+UA = "AerostratosphericOlneyData/1.0 (https://www.aerostratospheric.com/olney-data.html; open dataset collector)"
 
 STATUS = {}
 socket.setdefaulttimeout(45)
@@ -1580,7 +1580,7 @@ def build_latest(current, forecast_periods, hours, alerts, sun_rows, frost_summa
     latest = {
         "dataset": "Olney, Illinois open dataset",
         "publisher": "Aerostratospheric",
-        "page": "https://www.midwestsds.com/olney-data.html",
+        "page": "https://www.aerostratospheric.com/olney-data.html",
         "github": "https://github.com/Midwest-Stratospheric/olney-il-data",
         "huggingface": "https://huggingface.co/datasets/aerostratospheric/olney-il-data",
         "generated_utc": iso(now_utc()),

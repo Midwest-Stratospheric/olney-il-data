@@ -1,7 +1,7 @@
 {
   "dataset": "Olney, Illinois open dataset",
   "publisher": "Aerostratospheric",
-  "page": "https://www.midwestsds.com/olney-data.html",
+  "page": "https://www.aerostratospheric.com/olney-data.html",
   "github": "https://github.com/Midwest-Stratospheric/olney-il-data",
   "huggingface": "https://huggingface.co/datasets/aerostratospheric/olney-il-data",
   "generated_utc": "2026-12-31T18:49:26Z",

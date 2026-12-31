@@ -2,7 +2,7 @@
 
 Ongoing local dataset for Olney, Illinois and Richland County, published by Aerostratospheric.
 
-- Live page: https://www.midwestsds.com/olney-data.html
+- Live page: https://www.aerostratospheric.com/olney-data.html
 - Code and data: https://github.com/Midwest-Stratospheric/olney-il-data
 - Hugging Face: https://huggingface.co/datasets/aerostratospheric/olney-il-data
 
@@ -46,7 +46,7 @@ Parquet copies of the CSV tables are written beside them.
 
 Distances are great-circle distances from Olney, Illinois (38.7306, -88.0853). See `data/stations.csv`.
 
-Aerostratospheric does not operate a public observing station in Olney. The fixed ground weather station is Aerostratospheric Fixed Weather Station KILCASEY47 in Casey, Illinois, about 64 km from Olney. It is not used as an Olney observation here. The Olney corporate office address already published on midwestsds.com is not an observing site.
+Aerostratospheric does not operate a public observing station in Olney. The fixed ground weather station is Aerostratospheric Fixed Weather Station KILCASEY47 in Casey, Illinois, about 64 km from Olney. It is not used as an Olney observation here. The Olney corporate office address already published on https://www.aerostratospheric.com is not an observing site.
 
 The OLNEY 2 S cooperative station record in GHCN-Daily currently ends on 2026-07-07. Later daily temperatures come from Olney-Noble Airport, and later precipitation comes from CoCoRaHS OLNEY 1.5 NE when those stations report. The source station is named on each derived row where stations are combined.
 
