@@ -2,32 +2,32 @@
   "note": "Nighttime lows from the NWS forecast for grid ILX 104,10. Thresholds: 36 F near frost, 32 F frost or freeze, 28 F hard freeze.",
   "nights": [
     {
-      "name": "Tonight",
-      "start": "2026-12-30T20:00:00-06:00",
+      "name": "Overnight",
+      "start": "2026-12-31T04:00:00-06:00",
       "low_f": 27,
       "risk": "hard freeze possible",
-      "short_forecast": "Widespread Fog then Widespread Freezing Fog"
+      "short_forecast": "Widespread Fog"
     },
     {
       "name": "Thursday Night",
       "start": "2026-12-31T18:00:00-06:00",
-      "low_f": 35,
+      "low_f": 33,
       "risk": "near frost",
-      "short_forecast": "Mostly Cloudy"
+      "short_forecast": "Partly Cloudy"
     },
     {
       "name": "Friday Night",
       "start": "2027-01-01T18:00:00-06:00",
-      "low_f": 42,
+      "low_f": 40,
       "risk": "none",
-      "short_forecast": "Slight Chance Light Rain"
+      "short_forecast": "Mostly Cloudy"
     },
     {
       "name": "Saturday Night",
       "start": "2027-01-02T18:00:00-06:00",
-      "low_f": 40,
+      "low_f": 38,
       "risk": "none",
-      "short_forecast": "Mostly Cloudy then Slight Chance Light Rain"
+      "short_forecast": "Mostly Cloudy"
     },
     {
       "name": "Sunday Night",

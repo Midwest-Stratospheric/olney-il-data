@@ -1,102 +1,102 @@
 {
-  "updated": "2026-12-31T02:21:22+00:00",
+  "updated": "2026-12-31T10:21:29+00:00",
   "grid": "ILX/104,10",
   "periods": [
     {
-      "name": "Tonight",
-      "start": "2026-12-30T20:00:00-06:00",
+      "name": "Overnight",
+      "start": "2026-12-31T04:00:00-06:00",
       "end": "2026-12-31T06:00:00-06:00",
       "is_daytime": false,
       "temperature_f": 27,
       "wind_speed": "3 mph",
       "wind_direction": "SSE",
       "precip_probability_pct": 0,
-      "short_forecast": "Widespread Fog then Widespread Freezing Fog",
-      "detailed_forecast": "Widespread fog and widespread freezing fog before 9pm, then widespread freezing fog and areas of fog. Mostly cloudy, with a low around 27. South southeast wind around 3 mph."
+      "short_forecast": "Widespread Fog",
+      "detailed_forecast": "Widespread fog and widespread freezing fog. Mostly cloudy, with a low around 27. South southeast wind around 3 mph."
     },
     {
       "name": "Thursday",
       "start": "2026-12-31T06:00:00-06:00",
       "end": "2026-12-31T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 47,
-      "wind_speed": "3 to 10 mph",
+      "temperature_f": 44,
+      "wind_speed": "5 to 9 mph",
       "wind_direction": "SSE",
-      "precip_probability_pct": 1,
-      "short_forecast": "Patchy Fog then Mostly Sunny",
-      "detailed_forecast": "Patchy fog before 8am. Mostly sunny, with a high near 47. South southeast wind 3 to 10 mph, with gusts as high as 17 mph."
+      "precip_probability_pct": 0,
+      "short_forecast": "Areas Of Fog then Partly Sunny",
+      "detailed_forecast": "Areas of fog and areas of freezing fog before 10am. Partly sunny, with a high near 44. South southeast wind 5 to 9 mph, with gusts as high as 16 mph."
     },
     {
       "name": "Thursday Night",
       "start": "2026-12-31T18:00:00-06:00",
       "end": "2027-01-01T06:00:00-06:00",
       "is_daytime": false,
-      "temperature_f": 35,
-      "wind_speed": "7 mph",
-      "wind_direction": "S",
-      "precip_probability_pct": 0,
-      "short_forecast": "Mostly Cloudy",
-      "detailed_forecast": "Mostly cloudy, with a low around 35. South wind around 7 mph."
+      "temperature_f": 33,
+      "wind_speed": "6 mph",
+      "wind_direction": "SSE",
+      "precip_probability_pct": 1,
+      "short_forecast": "Partly Cloudy",
+      "detailed_forecast": "Partly cloudy, with a low around 33. South southeast wind around 6 mph."
     },
     {
       "name": "New Year's Day",
       "start": "2027-01-01T06:00:00-06:00",
       "end": "2027-01-01T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 53,
-      "wind_speed": "3 to 8 mph",
+      "temperature_f": 51,
+      "wind_speed": "5 to 8 mph",
       "wind_direction": "S",
       "precip_probability_pct": 0,
       "short_forecast": "Mostly Cloudy",
-      "detailed_forecast": "Mostly cloudy, with a high near 53. South wind 3 to 8 mph."
+      "detailed_forecast": "Mostly cloudy, with a high near 51. South wind 5 to 8 mph."
     },
     {
       "name": "Friday Night",
       "start": "2027-01-01T18:00:00-06:00",
       "end": "2027-01-02T06:00:00-06:00",
       "is_daytime": false,
-      "temperature_f": 42,
-      "wind_speed": "2 mph",
-      "wind_direction": "WNW",
-      "precip_probability_pct": 20,
-      "short_forecast": "Slight Chance Light Rain",
-      "detailed_forecast": "A slight chance of rain. Mostly cloudy, with a low around 42. West northwest wind around 2 mph."
+      "temperature_f": 40,
+      "wind_speed": "0 to 3 mph",
+      "wind_direction": "SSE",
+      "precip_probability_pct": 8,
+      "short_forecast": "Mostly Cloudy",
+      "detailed_forecast": "Mostly cloudy, with a low around 40. South southeast wind 0 to 3 mph."
     },
     {
       "name": "Saturday",
       "start": "2027-01-02T06:00:00-06:00",
       "end": "2027-01-02T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 53,
+      "temperature_f": 51,
       "wind_speed": "2 to 7 mph",
       "wind_direction": "ENE",
-      "precip_probability_pct": 2,
+      "precip_probability_pct": 3,
       "short_forecast": "Partly Sunny",
-      "detailed_forecast": "Partly sunny, with a high near 53. East northeast wind 2 to 7 mph."
+      "detailed_forecast": "Partly sunny, with a high near 51. East northeast wind 2 to 7 mph."
     },
     {
       "name": "Saturday Night",
       "start": "2027-01-02T18:00:00-06:00",
       "end": "2027-01-03T06:00:00-06:00",
       "is_daytime": false,
-      "temperature_f": 40,
-      "wind_speed": "6 to 10 mph",
+      "temperature_f": 38,
+      "wind_speed": "6 to 12 mph",
       "wind_direction": "E",
-      "precip_probability_pct": 15,
-      "short_forecast": "Mostly Cloudy then Slight Chance Light Rain",
-      "detailed_forecast": "A slight chance of rain after midnight. Mostly cloudy, with a low around 40. East wind 6 to 10 mph, with gusts as high as 17 mph."
+      "precip_probability_pct": 12,
+      "short_forecast": "Mostly Cloudy",
+      "detailed_forecast": "Mostly cloudy, with a low around 38. East wind 6 to 12 mph, with gusts as high as 18 mph."
     },
     {
       "name": "Sunday",
       "start": "2027-01-03T06:00:00-06:00",
       "end": "2027-01-03T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 54,
-      "wind_speed": "10 to 16 mph",
+      "temperature_f": 53,
+      "wind_speed": "12 to 15 mph",
       "wind_direction": "ESE",
-      "precip_probability_pct": 22,
+      "precip_probability_pct": 17,
       "short_forecast": "Slight Chance Light Rain",
-      "detailed_forecast": "A slight chance of rain. Mostly cloudy, with a high near 54."
+      "detailed_forecast": "A slight chance of rain. Mostly cloudy, with a high near 53."
     },
     {
       "name": "Sunday Night",
@@ -104,23 +104,23 @@
       "end": "2027-01-04T06:00:00-06:00",
       "is_daytime": false,
       "temperature_f": 45,
-      "wind_speed": "20 mph",
+      "wind_speed": "18 mph",
       "wind_direction": "SE",
-      "precip_probability_pct": 89,
+      "precip_probability_pct": 79,
       "short_forecast": "Light Rain",
-      "detailed_forecast": "Rain. Mostly cloudy, with a low around 45. Chance of precipitation is 90%."
+      "detailed_forecast": "Rain. Mostly cloudy, with a low around 45. Chance of precipitation is 80%."
     },
     {
       "name": "Monday",
       "start": "2027-01-04T06:00:00-06:00",
       "end": "2027-01-04T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 56,
-      "wind_speed": "13 to 20 mph",
+      "temperature_f": 55,
+      "wind_speed": "13 to 18 mph",
       "wind_direction": "SSE",
-      "precip_probability_pct": 58,
-      "short_forecast": "Light Rain Likely",
-      "detailed_forecast": "Rain likely. Mostly cloudy, with a high near 56."
+      "precip_probability_pct": 75,
+      "short_forecast": "Light Rain",
+      "detailed_forecast": "Rain. Cloudy, with a high near 55."
     },
     {
       "name": "Monday Night",
@@ -128,9 +128,9 @@
       "end": "2027-01-05T06:00:00-06:00",
       "is_daytime": false,
       "temperature_f": 44,
-      "wind_speed": "3 to 12 mph",
+      "wind_speed": "5 to 12 mph",
       "wind_direction": "SSE",
-      "precip_probability_pct": 28,
+      "precip_probability_pct": 35,
       "short_forecast": "Chance Light Rain",
       "detailed_forecast": "A chance of rain. Mostly cloudy, with a low around 44."
     },
@@ -139,12 +139,12 @@
       "start": "2027-01-05T06:00:00-06:00",
       "end": "2027-01-05T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 56,
-      "wind_speed": "3 to 8 mph",
-      "wind_direction": "S",
-      "precip_probability_pct": 27,
+      "temperature_f": 55,
+      "wind_speed": "7 mph",
+      "wind_direction": "SSE",
+      "precip_probability_pct": 32,
       "short_forecast": "Chance Light Rain",
-      "detailed_forecast": "A chance of rain. Mostly cloudy, with a high near 56."
+      "detailed_forecast": "A chance of rain. Mostly cloudy, with a high near 55."
     },
     {
       "name": "Tuesday Night",
@@ -154,7 +154,7 @@
       "temperature_f": 42,
       "wind_speed": "3 mph",
       "wind_direction": "S",
-      "precip_probability_pct": 37,
+      "precip_probability_pct": 41,
       "short_forecast": "Chance Light Rain",
       "detailed_forecast": "A chance of rain. Mostly cloudy, with a low around 42."
     },
@@ -163,12 +163,12 @@
       "start": "2027-01-06T06:00:00-06:00",
       "end": "2027-01-06T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 52,
-      "wind_speed": "2 to 6 mph",
-      "wind_direction": "SW",
-      "precip_probability_pct": 36,
+      "temperature_f": 53,
+      "wind_speed": "1 to 5 mph",
+      "wind_direction": "SSW",
+      "precip_probability_pct": 31,
       "short_forecast": "Chance Light Rain",
-      "detailed_forecast": "A chance of rain. Partly sunny, with a high near 52."
+      "detailed_forecast": "A chance of rain. Partly sunny, with a high near 53."
     }
   ]
 }

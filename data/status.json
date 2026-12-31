@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-31T02:46:10Z",
+  "generated_utc": "2026-12-31T10:58:56Z",
   "sources": {
     "current_observation": {
       "ok": true,
-      "detail": "2026-12-31T01:55:00+00:00",
+      "detail": "2026-12-31T10:15:00+00:00",
       "rows": 1
     },
     "observations_hourly": {
       "ok": true,
-      "detail": "2001-07-17T19:22:00Z to 2026-12-31T02:35:00Z",
-      "rows": 639426
+      "detail": "2001-07-17T19:22:00Z to 2026-12-31T10:35:00Z",
+      "rows": 639450
     },
     "climate_daily_olney_2s": {
       "ok": true,
@@ -28,13 +28,13 @@
     },
     "airport_daily": {
       "ok": true,
-      "detail": "2001-07-17 to 2026-12-30",
-      "rows": 9046
+      "detail": "2001-07-17 to 2026-12-31",
+      "rows": 9047
     },
     "soil_et_daily": {
       "ok": true,
-      "detail": "1981-01-01 to 2026-12-27",
-      "rows": 16797
+      "detail": "1981-01-01 to 2026-12-28",
+      "rows": 16798
     },
     "drought_weekly_richland": {
       "ok": true,
@@ -43,18 +43,18 @@
     },
     "air_quality_hourly": {
       "ok": true,
-      "detail": "35 hourly files read, 3309 rows",
-      "rows": 3309
+      "detail": "35 hourly files read, 3389 rows",
+      "rows": 3389
     },
     "uv_hourly_forecast": {
-      "ok": false,
-      "detail": "HTTPError: HTTP Error 404: NOT FOUND",
-      "rows": null
+      "ok": true,
+      "detail": "11 hours in latest forecast",
+      "rows": 22
     },
     "rivers": {
       "ok": true,
-      "detail": "15 latest readings, 72388 daily rows",
-      "rows": 72388
+      "detail": "15 latest readings, 72396 daily rows",
+      "rows": 72396
     },
     "alerts": {
       "ok": true,
@@ -78,13 +78,13 @@
     },
     "sun_moon": {
       "ok": true,
-      "detail": "2026-12-30 to 2027-01-14",
+      "detail": "2026-12-31 to 2027-01-15",
       "rows": 16
     },
     "growing_degree_days": {
       "ok": true,
-      "detail": "1896-11-01 to 2026-12-30",
-      "rows": 45849
+      "detail": "1896-11-01 to 2026-12-31",
+      "rows": 45850
     },
     "frost_dates": {
       "ok": true,
@@ -92,9 +92,9 @@
       "rows": 131
     },
     "usda_crops": {
-      "ok": true,
-      "detail": "6 county estimates",
-      "rows": 6
+      "ok": false,
+      "detail": "HTTPError: HTTP Error 403: Forbidden",
+      "rows": null
     },
     "rainfall_totals": {
       "ok": true,
