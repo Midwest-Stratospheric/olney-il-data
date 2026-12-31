@@ -1,84 +1,84 @@
 {
   "city": "Olney",
   "state": "IL",
-  "collected_utc": "2026-12-31T10:58:25Z",
+  "collected_utc": "2026-12-31T18:48:33Z",
   "hours": [
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 07 AM",
       "uv_index": "0",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 08 AM",
       "uv_index": "0",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 09 AM",
       "uv_index": "1",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 10 AM",
       "uv_index": "1",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 11 AM",
       "uv_index": "2",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 12 PM",
       "uv_index": "2",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 01 PM",
       "uv_index": "1",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 02 PM",
       "uv_index": "1",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 03 PM",
       "uv_index": "0",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 04 PM",
       "uv_index": "0",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Dec/31/2026 05 PM",
       "uv_index": "0",
-      "collected_utc": "2026-12-31T10:58:25Z"
+      "collected_utc": "2026-12-31T18:48:33Z"
     }
   ]
 }

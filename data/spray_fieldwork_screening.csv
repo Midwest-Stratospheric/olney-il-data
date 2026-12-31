@@ -1,48 +1,40 @@
 start,temperature_f,wind_mph,relative_humidity_pct,precip_probability_pct,screening,notes
-2026-12-31T04:00:00-06:00,27,3.0,100,0,within screening range,
-2026-12-31T05:00:00-06:00,27,3.0,100,0,within screening range,
-2026-12-31T06:00:00-06:00,28,5.0,100,0,within screening range,
-2026-12-31T07:00:00-06:00,29,5.0,96,0,within screening range,
-2026-12-31T08:00:00-06:00,31,6.0,89,0,within screening range,
-2026-12-31T09:00:00-06:00,33,7.0,82,0,within screening range,
-2026-12-31T10:00:00-06:00,35,8.0,82,0,within screening range,
-2026-12-31T11:00:00-06:00,38,8.0,70,0,within screening range,
-2026-12-31T12:00:00-06:00,42,9.0,62,0,within screening range,
-2026-12-31T13:00:00-06:00,43,9.0,60,0,within screening range,
-2026-12-31T14:00:00-06:00,44,9.0,57,0,within screening range,
-2026-12-31T15:00:00-06:00,44,8.0,60,0,within screening range,
-2026-12-31T16:00:00-06:00,42,7.0,65,0,within screening range,
-2026-12-31T17:00:00-06:00,40,7.0,67,0,within screening range,
-2026-12-31T18:00:00-06:00,37,6.0,75,1,within screening range,
-2026-12-31T19:00:00-06:00,37,6.0,72,1,within screening range,
-2026-12-31T20:00:00-06:00,37,6.0,72,1,within screening range,
-2026-12-31T21:00:00-06:00,36,6.0,72,1,within screening range,
-2026-12-31T22:00:00-06:00,36,5.0,72,1,within screening range,
-2026-12-31T23:00:00-06:00,36,5.0,75,1,within screening range,
-2027-01-01T00:00:00-06:00,36,5.0,75,1,within screening range,
-2027-01-01T01:00:00-06:00,35,5.0,78,1,within screening range,
-2027-01-01T02:00:00-06:00,35,6.0,78,1,within screening range,
-2027-01-01T03:00:00-06:00,35,6.0,82,1,within screening range,
-2027-01-01T04:00:00-06:00,35,6.0,82,0,within screening range,
-2027-01-01T05:00:00-06:00,34,6.0,85,0,within screening range,
-2027-01-01T06:00:00-06:00,35,6.0,85,0,within screening range,
-2027-01-01T07:00:00-06:00,35,6.0,85,0,within screening range,
-2027-01-01T08:00:00-06:00,37,6.0,85,0,within screening range,
-2027-01-01T09:00:00-06:00,41,7.0,79,0,within screening range,
-2027-01-01T10:00:00-06:00,44,8.0,76,0,within screening range,
-2027-01-01T11:00:00-06:00,46,8.0,73,0,within screening range,
-2027-01-01T12:00:00-06:00,49,8.0,68,0,within screening range,
-2027-01-01T13:00:00-06:00,49,7.0,71,0,within screening range,
-2027-01-01T14:00:00-06:00,50,7.0,71,0,within screening range,
-2027-01-01T15:00:00-06:00,51,7.0,68,0,within screening range,
-2027-01-01T16:00:00-06:00,50,6.0,74,0,within screening range,
-2027-01-01T17:00:00-06:00,49,5.0,74,0,within screening range,
-2027-01-01T18:00:00-06:00,47,3.0,79,8,within screening range,
-2027-01-01T19:00:00-06:00,45,1.0,86,8,outside screening range,wind under 3 mph
-2027-01-01T20:00:00-06:00,44,1.0,89,8,outside screening range,wind under 3 mph
-2027-01-01T21:00:00-06:00,44,1.0,86,8,outside screening range,wind under 3 mph
-2027-01-01T22:00:00-06:00,44,1.0,86,8,outside screening range,wind under 3 mph
-2027-01-01T23:00:00-06:00,44,0.0,89,8,outside screening range,wind under 3 mph
+2026-12-31T12:00:00-06:00,37,9.0,85,0,within screening range,
+2026-12-31T13:00:00-06:00,39,8.0,79,0,within screening range,
+2026-12-31T14:00:00-06:00,40,8.0,76,0,within screening range,
+2026-12-31T15:00:00-06:00,40,7.0,76,0,within screening range,
+2026-12-31T16:00:00-06:00,40,7.0,73,0,within screening range,
+2026-12-31T17:00:00-06:00,39,6.0,70,0,within screening range,
+2026-12-31T18:00:00-06:00,37,6.0,75,0,within screening range,
+2026-12-31T19:00:00-06:00,36,6.0,79,0,within screening range,
+2026-12-31T20:00:00-06:00,35,5.0,78,0,within screening range,
+2026-12-31T21:00:00-06:00,35,5.0,78,0,within screening range,
+2026-12-31T22:00:00-06:00,35,5.0,78,1,within screening range,
+2026-12-31T23:00:00-06:00,34,5.0,82,1,within screening range,
+2027-01-01T00:00:00-06:00,34,3.0,82,1,within screening range,
+2027-01-01T01:00:00-06:00,34,3.0,82,1,within screening range,
+2027-01-01T02:00:00-06:00,33,3.0,85,1,within screening range,
+2027-01-01T03:00:00-06:00,33,3.0,85,1,within screening range,
+2027-01-01T04:00:00-06:00,34,3.0,85,1,within screening range,
+2027-01-01T05:00:00-06:00,34,3.0,85,1,within screening range,
+2027-01-01T06:00:00-06:00,34,3.0,85,0,within screening range,
+2027-01-01T07:00:00-06:00,35,5.0,85,0,within screening range,
+2027-01-01T08:00:00-06:00,36,5.0,85,2,within screening range,
+2027-01-01T09:00:00-06:00,39,6.0,85,2,within screening range,
+2027-01-01T10:00:00-06:00,43,6.0,76,2,within screening range,
+2027-01-01T11:00:00-06:00,45,7.0,73,2,within screening range,
+2027-01-01T12:00:00-06:00,47,7.0,71,1,within screening range,
+2027-01-01T13:00:00-06:00,48,6.0,71,1,within screening range,
+2027-01-01T14:00:00-06:00,49,6.0,71,1,within screening range,
+2027-01-01T15:00:00-06:00,50,6.0,71,1,within screening range,
+2027-01-01T16:00:00-06:00,49,3.0,74,0,within screening range,
+2027-01-01T17:00:00-06:00,46,3.0,83,0,within screening range,
+2027-01-01T18:00:00-06:00,44,2.0,89,2,outside screening range,wind under 3 mph
+2027-01-01T19:00:00-06:00,43,1.0,89,9,outside screening range,wind under 3 mph
+2027-01-01T20:00:00-06:00,43,1.0,89,0,outside screening range,wind under 3 mph
+2027-01-01T21:00:00-06:00,42,0.0,93,0,outside screening range,wind under 3 mph
+2027-01-01T22:00:00-06:00,42,0.0,93,3,outside screening range,wind under 3 mph
+2027-01-01T23:00:00-06:00,42,0.0,96,9,outside screening range,wind under 3 mph
 2027-01-02T00:00:00-06:00,44,0.0,89,3,outside screening range,wind under 3 mph
 2027-01-02T01:00:00-06:00,43,0.0,93,3,outside screening range,wind under 3 mph
 2027-01-02T02:00:00-06:00,42,0.0,96,3,outside screening range,wind under 3 mph
@@ -71,3 +63,11 @@ start,temperature_f,wind_mph,relative_humidity_pct,precip_probability_pct,screen
 2027-01-03T01:00:00-06:00,40,9.0,89,12,within screening range,
 2027-01-03T02:00:00-06:00,39,9.0,89,12,within screening range,
 2027-01-03T03:00:00-06:00,39,10.0,89,12,within screening range,
+2027-01-03T04:00:00-06:00,38,10.0,89,12,within screening range,
+2027-01-03T05:00:00-06:00,38,12.0,89,12,outside screening range,wind over 10 mph
+2027-01-03T06:00:00-06:00,38,12.0,89,17,outside screening range,wind over 10 mph
+2027-01-03T07:00:00-06:00,39,12.0,89,17,outside screening range,wind over 10 mph
+2027-01-03T08:00:00-06:00,40,13.0,89,17,outside screening range,wind over 10 mph
+2027-01-03T09:00:00-06:00,42,13.0,86,17,outside screening range,wind over 10 mph
+2027-01-03T10:00:00-06:00,44,13.0,82,17,outside screening range,wind over 10 mph
+2027-01-03T11:00:00-06:00,47,13.0,74,17,outside screening range,wind over 10 mph

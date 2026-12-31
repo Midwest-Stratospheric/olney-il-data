@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-31T10:58:56Z",
+  "generated_utc": "2026-12-31T18:49:26Z",
   "sources": {
     "current_observation": {
       "ok": true,
-      "detail": "2026-12-31T10:15:00+00:00",
+      "detail": "2026-12-31T17:35:00+00:00",
       "rows": 1
     },
     "observations_hourly": {
       "ok": true,
-      "detail": "2001-07-17T19:22:00Z to 2026-12-31T10:35:00Z",
-      "rows": 639450
+      "detail": "2001-07-17T19:22:00Z to 2026-12-31T18:35:00Z",
+      "rows": 639474
     },
     "climate_daily_olney_2s": {
       "ok": true,
@@ -38,13 +38,13 @@
     },
     "drought_weekly_richland": {
       "ok": true,
-      "detail": "2000-01-04 to 2026-12-22",
-      "rows": 1408
+      "detail": "2000-01-04 to 2026-12-29",
+      "rows": 1409
     },
     "air_quality_hourly": {
       "ok": true,
-      "detail": "35 hourly files read, 3389 rows",
-      "rows": 3389
+      "detail": "35 hourly files read, 3467 rows",
+      "rows": 3467
     },
     "uv_hourly_forecast": {
       "ok": true,
@@ -58,8 +58,8 @@
     },
     "alerts": {
       "ok": true,
-      "detail": "1 active alerts",
-      "rows": 1
+      "detail": "0 active alerts",
+      "rows": 0
     },
     "storm_reports": {
       "ok": true,
@@ -92,9 +92,9 @@
       "rows": 131
     },
     "usda_crops": {
-      "ok": false,
-      "detail": "HTTPError: HTTP Error 403: Forbidden",
-      "rows": null
+      "ok": true,
+      "detail": "6 county estimates",
+      "rows": 6
     },
     "rainfall_totals": {
       "ok": true,
