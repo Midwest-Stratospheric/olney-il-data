@@ -75,4 +75,4 @@ The compilation, documentation, and collector code are released under CC BY 4.0.
 
 - [Olney data](https://www.aerostratospheric.com/olney-data.html)
 - [Research](https://www.aerostratospheric.com/research.html)
-- [Data Hub](https://www.aerostratospheric.com/msds-data-hub.html)
+- [Data Hub](https://www.aerostratospheric.com/data-hub.html)
