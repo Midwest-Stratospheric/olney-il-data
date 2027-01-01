@@ -4,7 +4,7 @@
   "page": "https://www.aerostratospheric.com/olney-data.html",
   "github": "https://github.com/Midwest-Stratospheric/olney-il-data",
   "huggingface": "https://huggingface.co/datasets/aerostratospheric/olney-il-data",
-  "generated_utc": "2027-01-01T17:29:06Z",
+  "generated_utc": "2027-01-01T23:41:24Z",
   "reference_point": {
     "name": "Olney, Illinois",
     "latitude": 38.7306,
@@ -15,33 +15,33 @@
   "current": {
     "station_id": "KOLY",
     "station_name": "Olney-Noble Airport",
-    "observed_utc": "2027-01-01T16:35:00+00:00",
-    "text": "Partly Cloudy",
-    "temperature_c": "9.4",
-    "temperature_f": "48.9",
-    "dewpoint_c": "-0.3",
-    "dewpoint_f": "31.5",
-    "relative_humidity_pct": "50.8",
-    "wind_direction_deg": "180",
-    "wind_mph": "6.9",
+    "observed_utc": "2027-01-01T22:55:00+00:00",
+    "text": "Clear",
+    "temperature_c": "9.2",
+    "temperature_f": "48.6",
+    "dewpoint_c": "0.8",
+    "dewpoint_f": "33.4",
+    "relative_humidity_pct": "55.7",
+    "wind_direction_deg": "0",
+    "wind_mph": "0",
     "wind_gust_mph": "",
     "visibility_mi": "10",
-    "pressure_inhg": "30.15",
+    "pressure_inhg": "30.13",
     "precip_last_hour_in": "",
     "newer_report_without_temperature_utc": ""
   },
   "forecast_periods": [
     {
       "name": "New Year's Day",
-      "start": "2027-01-01T11:00:00-06:00",
+      "start": "2027-01-01T17:00:00-06:00",
       "end": "2027-01-01T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 52,
-      "wind_speed": "1 to 6 mph",
+      "temperature_f": 55,
+      "wind_speed": "2 mph",
       "wind_direction": "S",
       "precip_probability_pct": 0,
-      "short_forecast": "Mostly Cloudy",
-      "detailed_forecast": "Mostly cloudy. High near 52, with temperatures falling to around 46 in the afternoon. South wind 1 to 6 mph."
+      "short_forecast": "Partly Sunny",
+      "detailed_forecast": "Partly sunny. High near 55, with temperatures falling to around 50 in the afternoon. South wind around 2 mph."
     },
     {
       "name": "Tonight",
@@ -49,11 +49,11 @@
       "end": "2027-01-02T06:00:00-06:00",
       "is_daytime": false,
       "temperature_f": 38,
-      "wind_speed": "0 to 5 mph",
-      "wind_direction": "NE",
+      "wind_speed": "0 to 8 mph",
+      "wind_direction": "E",
       "precip_probability_pct": 0,
       "short_forecast": "Mostly Cloudy",
-      "detailed_forecast": "Mostly cloudy, with a low around 38. Northeast wind 0 to 5 mph."
+      "detailed_forecast": "Mostly cloudy, with a low around 38. East wind 0 to 8 mph."
     },
     {
       "name": "Saturday",
@@ -73,83 +73,83 @@
       "end": "2027-01-03T06:00:00-06:00",
       "is_daytime": false,
       "temperature_f": 34,
-      "wind_speed": "7 to 12 mph",
+      "wind_speed": "7 to 10 mph",
       "wind_direction": "E",
-      "precip_probability_pct": 4,
+      "precip_probability_pct": 3,
       "short_forecast": "Partly Cloudy",
-      "detailed_forecast": "Partly cloudy, with a low around 34. East wind 7 to 12 mph, with gusts as high as 18 mph."
+      "detailed_forecast": "Partly cloudy, with a low around 34. East wind 7 to 10 mph, with gusts as high as 18 mph."
     },
     {
       "name": "Sunday",
       "start": "2027-01-03T06:00:00-06:00",
       "end": "2027-01-03T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 52,
+      "temperature_f": 50,
       "wind_speed": "14 mph",
       "wind_direction": "ESE",
-      "precip_probability_pct": 14,
+      "precip_probability_pct": 8,
       "short_forecast": "Mostly Cloudy",
-      "detailed_forecast": "Mostly cloudy, with a high near 52. East southeast wind around 14 mph, with gusts as high as 23 mph."
+      "detailed_forecast": "Mostly cloudy, with a high near 50. East southeast wind around 14 mph, with gusts as high as 23 mph."
     },
     {
       "name": "Sunday Night",
       "start": "2027-01-03T18:00:00-06:00",
       "end": "2027-01-04T06:00:00-06:00",
       "is_daytime": false,
-      "temperature_f": 44,
-      "wind_speed": "15 to 18 mph",
+      "temperature_f": 45,
+      "wind_speed": "14 to 17 mph",
       "wind_direction": "SE",
-      "precip_probability_pct": 88,
+      "precip_probability_pct": 86,
       "short_forecast": "Mostly Cloudy then Light Rain",
-      "detailed_forecast": "Rain after midnight. Mostly cloudy, with a low around 44. Southeast wind 15 to 18 mph, with gusts as high as 26 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+      "detailed_forecast": "Rain after midnight. Mostly cloudy, with a low around 45. Southeast wind 14 to 17 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
     },
     {
       "name": "Monday",
       "start": "2027-01-04T06:00:00-06:00",
       "end": "2027-01-04T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 54,
-      "wind_speed": "13 to 20 mph",
+      "temperature_f": 53,
+      "wind_speed": "12 to 17 mph",
       "wind_direction": "SSE",
-      "precip_probability_pct": 81,
-      "short_forecast": "Light Rain",
-      "detailed_forecast": "Rain. Cloudy, with a high near 54. South southeast wind 13 to 20 mph, with gusts as high as 26 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
+      "precip_probability_pct": 74,
+      "short_forecast": "Light Rain Likely",
+      "detailed_forecast": "Rain likely. Cloudy, with a high near 53. South southeast wind 12 to 17 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
     },
     {
       "name": "Monday Night",
       "start": "2027-01-04T18:00:00-06:00",
       "end": "2027-01-05T06:00:00-06:00",
       "is_daytime": false,
-      "temperature_f": 44,
-      "wind_speed": "5 to 13 mph",
+      "temperature_f": 43,
+      "wind_speed": "6 to 12 mph",
       "wind_direction": "SSE",
-      "precip_probability_pct": 21,
-      "short_forecast": "Slight Chance Light Rain",
-      "detailed_forecast": "A slight chance of rain. Mostly cloudy, with a low around 44."
+      "precip_probability_pct": 34,
+      "short_forecast": "Chance Light Rain",
+      "detailed_forecast": "A chance of rain. Mostly cloudy, with a low around 43. Chance of precipitation is 30%."
     },
     {
       "name": "Tuesday",
       "start": "2027-01-05T06:00:00-06:00",
       "end": "2027-01-05T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 56,
-      "wind_speed": "3 to 7 mph",
-      "wind_direction": "S",
-      "precip_probability_pct": 28,
+      "temperature_f": 54,
+      "wind_speed": "9 mph",
+      "wind_direction": "SSE",
+      "precip_probability_pct": 36,
       "short_forecast": "Chance Light Rain",
-      "detailed_forecast": "A chance of rain. Cloudy, with a high near 56. Chance of precipitation is 30%."
+      "detailed_forecast": "A chance of rain. Cloudy, with a high near 54. Chance of precipitation is 40%."
     },
     {
       "name": "Tuesday Night",
       "start": "2027-01-05T18:00:00-06:00",
       "end": "2027-01-06T06:00:00-06:00",
       "is_daytime": false,
-      "temperature_f": 41,
-      "wind_speed": "2 mph",
+      "temperature_f": 42,
+      "wind_speed": "1 to 6 mph",
       "wind_direction": "S",
-      "precip_probability_pct": 34,
+      "precip_probability_pct": 43,
       "short_forecast": "Chance Light Rain",
-      "detailed_forecast": "A chance of rain. Mostly cloudy, with a low around 41."
+      "detailed_forecast": "A chance of rain. Mostly cloudy, with a low around 42."
     },
     {
       "name": "Wednesday",
@@ -157,167 +157,101 @@
       "end": "2027-01-06T18:00:00-06:00",
       "is_daytime": true,
       "temperature_f": 55,
-      "wind_speed": "1 to 5 mph",
+      "wind_speed": "1 to 6 mph",
       "wind_direction": "SSW",
-      "precip_probability_pct": 20,
-      "short_forecast": "Slight Chance Light Rain",
-      "detailed_forecast": "A slight chance of rain. Mostly cloudy, with a high near 55."
+      "precip_probability_pct": 19,
+      "short_forecast": "Slight Chance Light Rain then Mostly Cloudy",
+      "detailed_forecast": "A slight chance of rain before noon. Mostly cloudy, with a high near 55."
     },
     {
       "name": "Wednesday Night",
       "start": "2027-01-06T18:00:00-06:00",
       "end": "2027-01-07T06:00:00-06:00",
       "is_daytime": false,
-      "temperature_f": 40,
+      "temperature_f": 42,
       "wind_speed": "2 mph",
       "wind_direction": "SSW",
-      "precip_probability_pct": 16,
-      "short_forecast": "Slight Chance Light Rain then Mostly Cloudy",
-      "detailed_forecast": "A slight chance of rain before midnight. Mostly cloudy, with a low around 40."
+      "precip_probability_pct": 9,
+      "short_forecast": "Partly Cloudy",
+      "detailed_forecast": "Partly cloudy, with a low around 42."
     },
     {
       "name": "Thursday",
       "start": "2027-01-07T06:00:00-06:00",
       "end": "2027-01-07T18:00:00-06:00",
       "is_daytime": true,
-      "temperature_f": 56,
-      "wind_speed": "2 to 6 mph",
-      "wind_direction": "SW",
-      "precip_probability_pct": 7,
+      "temperature_f": 57,
+      "wind_speed": "2 to 8 mph",
+      "wind_direction": "SSW",
+      "precip_probability_pct": 5,
       "short_forecast": "Partly Sunny",
-      "detailed_forecast": "Partly sunny, with a high near 56."
+      "detailed_forecast": "Partly sunny, with a high near 57."
     },
     {
       "name": "Thursday Night",
       "start": "2027-01-07T18:00:00-06:00",
       "end": "2027-01-08T06:00:00-06:00",
       "is_daytime": false,
-      "temperature_f": 41,
-      "wind_speed": "3 mph",
-      "wind_direction": "SSW",
-      "precip_probability_pct": 7,
-      "short_forecast": "Partly Cloudy",
-      "detailed_forecast": "Partly cloudy, with a low around 41."
+      "temperature_f": 44,
+      "wind_speed": "5 mph",
+      "wind_direction": "S",
+      "precip_probability_pct": 10,
+      "short_forecast": "Mostly Cloudy",
+      "detailed_forecast": "Mostly cloudy, with a low around 44."
     }
   ],
   "forecast_hourly": [
     {
-      "start": "2027-01-01T11:00:00-06:00",
-      "temperature_f": 48,
-      "wind_mph": 5.0,
-      "wind_speed_text": "5 mph",
-      "wind_direction": "SSW",
-      "relative_humidity_pct": 65,
-      "dewpoint_f": 37.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "start": "2027-01-01T12:00:00-06:00",
-      "temperature_f": 49,
-      "wind_mph": 6.0,
-      "wind_speed_text": "6 mph",
-      "wind_direction": "S",
-      "relative_humidity_pct": 66,
-      "dewpoint_f": 38.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "start": "2027-01-01T13:00:00-06:00",
-      "temperature_f": 51,
-      "wind_mph": 5.0,
-      "wind_speed_text": "5 mph",
-      "wind_direction": "S",
-      "relative_humidity_pct": 63,
-      "dewpoint_f": 39.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "start": "2027-01-01T14:00:00-06:00",
-      "temperature_f": 52,
-      "wind_mph": 5.0,
-      "wind_speed_text": "5 mph",
-      "wind_direction": "S",
-      "relative_humidity_pct": 61,
-      "dewpoint_f": 39.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "start": "2027-01-01T15:00:00-06:00",
-      "temperature_f": 52,
-      "wind_mph": 3.0,
-      "wind_speed_text": "3 mph",
-      "wind_direction": "S",
-      "relative_humidity_pct": 62,
-      "dewpoint_f": 39.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Partly Sunny"
-    },
-    {
-      "start": "2027-01-01T16:00:00-06:00",
+      "start": "2027-01-01T17:00:00-06:00",
       "temperature_f": 50,
       "wind_mph": 2.0,
       "wind_speed_text": "2 mph",
       "wind_direction": "S",
-      "relative_humidity_pct": 68,
-      "dewpoint_f": 40.0,
-      "precip_probability_pct": 0,
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "start": "2027-01-01T17:00:00-06:00",
-      "temperature_f": 46,
-      "wind_mph": 1.0,
-      "wind_speed_text": "1 mph",
-      "wind_direction": "SSE",
-      "relative_humidity_pct": 83,
+      "relative_humidity_pct": 71,
       "dewpoint_f": 41.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Mostly Cloudy"
+      "short_forecast": "Partly Sunny"
     },
     {
       "start": "2027-01-01T18:00:00-06:00",
-      "temperature_f": 45,
+      "temperature_f": 49,
       "wind_mph": 1.0,
       "wind_speed_text": "1 mph",
       "wind_direction": "SSE",
-      "relative_humidity_pct": 82,
+      "relative_humidity_pct": 71,
       "dewpoint_f": 40.0,
       "precip_probability_pct": 0,
       "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-01T19:00:00-06:00",
-      "temperature_f": 42,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 89,
+      "temperature_f": 48,
+      "wind_mph": 1.0,
+      "wind_speed_text": "1 mph",
+      "wind_direction": "ESE",
+      "relative_humidity_pct": 71,
       "dewpoint_f": 39.0,
       "precip_probability_pct": 0,
       "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-01T20:00:00-06:00",
-      "temperature_f": 41,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 89,
+      "temperature_f": 47,
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
+      "wind_direction": "SE",
+      "relative_humidity_pct": 71,
       "dewpoint_f": 38.0,
       "precip_probability_pct": 0,
       "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-01T21:00:00-06:00",
-      "temperature_f": 41,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 89,
+      "temperature_f": 45,
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
+      "wind_direction": "SSE",
+      "relative_humidity_pct": 78,
       "dewpoint_f": 38.0,
       "precip_probability_pct": 0,
       "short_forecast": "Mostly Cloudy"
@@ -325,9 +259,9 @@
     {
       "start": "2027-01-01T22:00:00-06:00",
       "temperature_f": 41,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
+      "wind_mph": 1.0,
+      "wind_speed_text": "1 mph",
+      "wind_direction": "S",
       "relative_humidity_pct": 89,
       "dewpoint_f": 38.0,
       "precip_probability_pct": 0,
@@ -339,7 +273,7 @@
       "wind_mph": 0.0,
       "wind_speed_text": "0 mph",
       "wind_direction": "",
-      "relative_humidity_pct": 92,
+      "relative_humidity_pct": 93,
       "dewpoint_f": 39.0,
       "precip_probability_pct": 0,
       "short_forecast": "Mostly Cloudy"
@@ -347,30 +281,30 @@
     {
       "start": "2027-01-02T00:00:00-06:00",
       "temperature_f": 41,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
-      "relative_humidity_pct": 92,
+      "wind_mph": 1.0,
+      "wind_speed_text": "1 mph",
+      "wind_direction": "NNE",
+      "relative_humidity_pct": 93,
       "dewpoint_f": 39.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Partly Cloudy"
+      "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-02T01:00:00-06:00",
       "temperature_f": 39,
-      "wind_mph": 0.0,
-      "wind_speed_text": "0 mph",
-      "wind_direction": "",
+      "wind_mph": 2.0,
+      "wind_speed_text": "2 mph",
+      "wind_direction": "NNE",
       "relative_humidity_pct": 100,
       "dewpoint_f": 39.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Partly Cloudy"
+      "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-02T02:00:00-06:00",
       "temperature_f": 39,
-      "wind_mph": 1.0,
-      "wind_speed_text": "1 mph",
+      "wind_mph": 3.0,
+      "wind_speed_text": "3 mph",
       "wind_direction": "NNE",
       "relative_humidity_pct": 100,
       "dewpoint_f": 39.0,
@@ -380,8 +314,8 @@
     {
       "start": "2027-01-02T03:00:00-06:00",
       "temperature_f": 39,
-      "wind_mph": 2.0,
-      "wind_speed_text": "2 mph",
+      "wind_mph": 5.0,
+      "wind_speed_text": "5 mph",
       "wind_direction": "NE",
       "relative_humidity_pct": 100,
       "dewpoint_f": 39.0,
@@ -391,8 +325,8 @@
     {
       "start": "2027-01-02T04:00:00-06:00",
       "temperature_f": 39,
-      "wind_mph": 3.0,
-      "wind_speed_text": "3 mph",
+      "wind_mph": 6.0,
+      "wind_speed_text": "6 mph",
       "wind_direction": "NE",
       "relative_humidity_pct": 96,
       "dewpoint_f": 38.0,
@@ -402,13 +336,13 @@
     {
       "start": "2027-01-02T05:00:00-06:00",
       "temperature_f": 39,
-      "wind_mph": 5.0,
-      "wind_speed_text": "5 mph",
+      "wind_mph": 8.0,
+      "wind_speed_text": "8 mph",
       "wind_direction": "NE",
       "relative_humidity_pct": 96,
       "dewpoint_f": 38.0,
       "precip_probability_pct": 0,
-      "short_forecast": "Cloudy"
+      "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-02T06:00:00-06:00",
@@ -449,7 +383,7 @@
       "wind_mph": 8.0,
       "wind_speed_text": "8 mph",
       "wind_direction": "ENE",
-      "relative_humidity_pct": 92,
+      "relative_humidity_pct": 93,
       "dewpoint_f": 39.0,
       "precip_probability_pct": 0,
       "short_forecast": "Partly Sunny"
@@ -610,124 +544,190 @@
     },
     {
       "start": "2027-01-03T00:00:00-06:00",
-      "temperature_f": 38,
+      "temperature_f": 36,
       "wind_mph": 8.0,
       "wind_speed_text": "8 mph",
       "wind_direction": "E",
       "relative_humidity_pct": 82,
-      "dewpoint_f": 33.0,
-      "precip_probability_pct": 4,
+      "dewpoint_f": 31.0,
+      "precip_probability_pct": 0,
       "short_forecast": "Partly Cloudy"
     },
     {
       "start": "2027-01-03T01:00:00-06:00",
-      "temperature_f": 37,
-      "wind_mph": 9.0,
-      "wind_speed_text": "9 mph",
+      "temperature_f": 35,
+      "wind_mph": 8.0,
+      "wind_speed_text": "8 mph",
       "wind_direction": "E",
       "relative_humidity_pct": 85,
-      "dewpoint_f": 33.0,
-      "precip_probability_pct": 4,
-      "short_forecast": "Partly Cloudy"
+      "dewpoint_f": 31.0,
+      "precip_probability_pct": 0,
+      "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-03T02:00:00-06:00",
-      "temperature_f": 37,
+      "temperature_f": 35,
       "wind_mph": 9.0,
       "wind_speed_text": "9 mph",
       "wind_direction": "E",
-      "relative_humidity_pct": 85,
-      "dewpoint_f": 33.0,
-      "precip_probability_pct": 4,
+      "relative_humidity_pct": 82,
+      "dewpoint_f": 30.0,
+      "precip_probability_pct": 0,
       "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-03T03:00:00-06:00",
-      "temperature_f": 36,
-      "wind_mph": 10.0,
-      "wind_speed_text": "10 mph",
+      "temperature_f": 34,
+      "wind_mph": 9.0,
+      "wind_speed_text": "9 mph",
       "wind_direction": "E",
-      "relative_humidity_pct": 89,
-      "dewpoint_f": 33.0,
-      "precip_probability_pct": 4,
+      "relative_humidity_pct": 85,
+      "dewpoint_f": 30.0,
+      "precip_probability_pct": 0,
       "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-03T04:00:00-06:00",
-      "temperature_f": 36,
+      "temperature_f": 34,
       "wind_mph": 10.0,
       "wind_speed_text": "10 mph",
       "wind_direction": "E",
-      "relative_humidity_pct": 89,
-      "dewpoint_f": 33.0,
-      "precip_probability_pct": 4,
+      "relative_humidity_pct": 85,
+      "dewpoint_f": 30.0,
+      "precip_probability_pct": 0,
       "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-03T05:00:00-06:00",
-      "temperature_f": 36,
-      "wind_mph": 12.0,
-      "wind_speed_text": "12 mph",
-      "wind_direction": "ESE",
+      "temperature_f": 34,
+      "wind_mph": 10.0,
+      "wind_speed_text": "10 mph",
+      "wind_direction": "E",
       "relative_humidity_pct": 85,
-      "dewpoint_f": 32.0,
-      "precip_probability_pct": 4,
+      "dewpoint_f": 30.0,
+      "precip_probability_pct": 3,
       "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-03T06:00:00-06:00",
-      "temperature_f": 36,
+      "temperature_f": 34,
       "wind_mph": 12.0,
       "wind_speed_text": "12 mph",
-      "wind_direction": "ESE",
+      "wind_direction": "E",
       "relative_humidity_pct": 85,
-      "dewpoint_f": 32.0,
-      "precip_probability_pct": 14,
+      "dewpoint_f": 30.0,
+      "precip_probability_pct": 6,
       "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-03T07:00:00-06:00",
-      "temperature_f": 37,
-      "wind_mph": 12.0,
-      "wind_speed_text": "12 mph",
-      "wind_direction": "ESE",
-      "relative_humidity_pct": 85,
-      "dewpoint_f": 33.0,
-      "precip_probability_pct": 14,
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "start": "2027-01-03T08:00:00-06:00",
-      "temperature_f": 39,
+      "temperature_f": 34,
       "wind_mph": 13.0,
       "wind_speed_text": "13 mph",
       "wind_direction": "ESE",
-      "relative_humidity_pct": 82,
-      "dewpoint_f": 34.0,
-      "precip_probability_pct": 14,
+      "relative_humidity_pct": 85,
+      "dewpoint_f": 30.0,
+      "precip_probability_pct": 6,
+      "short_forecast": "Cloudy"
+    },
+    {
+      "start": "2027-01-03T08:00:00-06:00",
+      "temperature_f": 35,
+      "wind_mph": 13.0,
+      "wind_speed_text": "13 mph",
+      "wind_direction": "ESE",
+      "relative_humidity_pct": 85,
+      "dewpoint_f": 31.0,
+      "precip_probability_pct": 6,
       "short_forecast": "Mostly Cloudy"
     },
     {
       "start": "2027-01-03T09:00:00-06:00",
-      "temperature_f": 40,
+      "temperature_f": 37,
       "wind_mph": 13.0,
       "wind_speed_text": "13 mph",
       "wind_direction": "ESE",
       "relative_humidity_pct": 82,
-      "dewpoint_f": 35.0,
-      "precip_probability_pct": 14,
-      "short_forecast": "Mostly Cloudy"
+      "dewpoint_f": 32.0,
+      "precip_probability_pct": 6,
+      "short_forecast": "Partly Sunny"
     },
     {
       "start": "2027-01-03T10:00:00-06:00",
-      "temperature_f": 42,
+      "temperature_f": 39,
       "wind_mph": 13.0,
       "wind_speed_text": "13 mph",
       "wind_direction": "ESE",
       "relative_humidity_pct": 79,
-      "dewpoint_f": 36.0,
-      "precip_probability_pct": 14,
+      "dewpoint_f": 33.0,
+      "precip_probability_pct": 6,
       "short_forecast": "Mostly Cloudy"
+    },
+    {
+      "start": "2027-01-03T11:00:00-06:00",
+      "temperature_f": 42,
+      "wind_mph": 14.0,
+      "wind_speed_text": "14 mph",
+      "wind_direction": "ESE",
+      "relative_humidity_pct": 73,
+      "dewpoint_f": 34.0,
+      "precip_probability_pct": 6,
+      "short_forecast": "Mostly Cloudy"
+    },
+    {
+      "start": "2027-01-03T12:00:00-06:00",
+      "temperature_f": 44,
+      "wind_mph": 14.0,
+      "wind_speed_text": "14 mph",
+      "wind_direction": "ESE",
+      "relative_humidity_pct": 70,
+      "dewpoint_f": 35.0,
+      "precip_probability_pct": 8,
+      "short_forecast": "Mostly Cloudy"
+    },
+    {
+      "start": "2027-01-03T13:00:00-06:00",
+      "temperature_f": 46,
+      "wind_mph": 14.0,
+      "wind_speed_text": "14 mph",
+      "wind_direction": "ESE",
+      "relative_humidity_pct": 68,
+      "dewpoint_f": 36.0,
+      "precip_probability_pct": 8,
+      "short_forecast": "Mostly Cloudy"
+    },
+    {
+      "start": "2027-01-03T14:00:00-06:00",
+      "temperature_f": 47,
+      "wind_mph": 13.0,
+      "wind_speed_text": "13 mph",
+      "wind_direction": "ESE",
+      "relative_humidity_pct": 71,
+      "dewpoint_f": 38.0,
+      "precip_probability_pct": 8,
+      "short_forecast": "Mostly Cloudy"
+    },
+    {
+      "start": "2027-01-03T15:00:00-06:00",
+      "temperature_f": 48,
+      "wind_mph": 13.0,
+      "wind_speed_text": "13 mph",
+      "wind_direction": "ESE",
+      "relative_humidity_pct": 71,
+      "dewpoint_f": 39.0,
+      "precip_probability_pct": 8,
+      "short_forecast": "Cloudy"
+    },
+    {
+      "start": "2027-01-03T16:00:00-06:00",
+      "temperature_f": 49,
+      "wind_mph": 14.0,
+      "wind_speed_text": "14 mph",
+      "wind_direction": "ESE",
+      "relative_humidity_pct": 68,
+      "dewpoint_f": 39.0,
+      "precip_probability_pct": 8,
+      "short_forecast": "Cloudy"
     }
   ],
   "alerts": {
@@ -735,7 +735,7 @@
       "latitude": 38.7306,
       "longitude": -88.0853
     },
-    "retrieved_utc": "2027-01-01T17:28:32Z",
+    "retrieved_utc": "2027-01-01T23:40:50Z",
     "count": 0,
     "alerts": []
   },
@@ -866,37 +866,37 @@
     {
       "name": "Sunday Night",
       "start": "2027-01-03T18:00:00-06:00",
-      "low_f": 44,
+      "low_f": 45,
       "risk": "none",
       "short_forecast": "Mostly Cloudy then Light Rain"
     },
     {
       "name": "Monday Night",
       "start": "2027-01-04T18:00:00-06:00",
-      "low_f": 44,
+      "low_f": 43,
       "risk": "none",
-      "short_forecast": "Slight Chance Light Rain"
+      "short_forecast": "Chance Light Rain"
     },
     {
       "name": "Tuesday Night",
       "start": "2027-01-05T18:00:00-06:00",
-      "low_f": 41,
+      "low_f": 42,
       "risk": "none",
       "short_forecast": "Chance Light Rain"
     },
     {
       "name": "Wednesday Night",
       "start": "2027-01-06T18:00:00-06:00",
-      "low_f": 40,
+      "low_f": 42,
       "risk": "none",
-      "short_forecast": "Slight Chance Light Rain then Mostly Cloudy"
+      "short_forecast": "Partly Cloudy"
     },
     {
       "name": "Thursday Night",
       "start": "2027-01-07T18:00:00-06:00",
-      "low_f": 41,
+      "low_f": 44,
       "risk": "none",
-      "short_forecast": "Partly Cloudy"
+      "short_forecast": "Mostly Cloudy"
     }
   ],
   "rainfall": {
@@ -1014,307 +1014,37 @@
       "site_id": "181630021",
       "site_name": "Evansville-Buena Vis",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 12:00",
+      "observed_local": "01/01/27 18:00",
       "utc_offset_hours": "-6",
       "parameter": "PMC",
       "unit": "UG/M3",
-      "value": "3.6"
+      "value": "5"
     },
     {
       "site_id": "181670018",
       "site_name": "Terre Haute-Lafayett",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 12:00",
+      "observed_local": "01/01/27 18:00",
       "utc_offset_hours": "-5",
       "parameter": "OZONE",
       "unit": "PPB",
-      "value": "23"
+      "value": "28"
     },
     {
       "site_id": "181670018",
       "site_name": "Terre Haute-Lafayett",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 12:00",
+      "observed_local": "01/01/27 18:00",
       "utc_offset_hours": "-5",
       "parameter": "PM2.5",
       "unit": "UG/M3",
-      "value": "9.3"
+      "value": "9.5"
     },
     {
       "site_id": "181670018",
       "site_name": "Terre Haute-Lafayett",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 12:00",
-      "utc_offset_hours": "-5",
-      "parameter": "SO2",
-      "unit": "PPB",
-      "value": "2.2"
-    },
-    {
-      "site_id": "170650002",
-      "site_name": "KNIGHT_P",
-      "agency": "Illinois EPA",
-      "observed_local": "01/01/27 13:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PM2.5",
-      "unit": "UG/M3",
-      "value": "6.7"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 13:00",
-      "utc_offset_hours": "-6",
-      "parameter": "NO2",
-      "unit": "PPB",
-      "value": "6.1"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 13:00",
-      "utc_offset_hours": "-6",
-      "parameter": "OZONE",
-      "unit": "PPB",
-      "value": "20"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 13:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PM10",
-      "unit": "UG/M3",
-      "value": "9"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 13:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PM2.5",
-      "unit": "UG/M3",
-      "value": "5.8"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 13:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PMC",
-      "unit": "UG/M3",
-      "value": "4.4"
-    },
-    {
-      "site_id": "181670018",
-      "site_name": "Terre Haute-Lafayett",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 13:00",
-      "utc_offset_hours": "-5",
-      "parameter": "OZONE",
-      "unit": "PPB",
-      "value": "22"
-    },
-    {
-      "site_id": "181670018",
-      "site_name": "Terre Haute-Lafayett",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 13:00",
-      "utc_offset_hours": "-5",
-      "parameter": "PM2.5",
-      "unit": "UG/M3",
-      "value": "12.5"
-    },
-    {
-      "site_id": "181670018",
-      "site_name": "Terre Haute-Lafayett",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 13:00",
-      "utc_offset_hours": "-5",
-      "parameter": "SO2",
-      "unit": "PPB",
-      "value": "2.2"
-    },
-    {
-      "site_id": "170650002",
-      "site_name": "KNIGHT_P",
-      "agency": "Illinois EPA",
-      "observed_local": "01/01/27 14:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PM2.5",
-      "unit": "UG/M3",
-      "value": "5.8"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 14:00",
-      "utc_offset_hours": "-6",
-      "parameter": "NO2",
-      "unit": "PPB",
-      "value": "7.5"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 14:00",
-      "utc_offset_hours": "-6",
-      "parameter": "OZONE",
-      "unit": "PPB",
-      "value": "20"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 14:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PM10",
-      "unit": "UG/M3",
-      "value": "9"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 14:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PM2.5",
-      "unit": "UG/M3",
-      "value": "6.2"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 14:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PMC",
-      "unit": "UG/M3",
-      "value": "4.1"
-    },
-    {
-      "site_id": "181670018",
-      "site_name": "Terre Haute-Lafayett",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 14:00",
-      "utc_offset_hours": "-5",
-      "parameter": "OZONE",
-      "unit": "PPB",
-      "value": "21"
-    },
-    {
-      "site_id": "181670018",
-      "site_name": "Terre Haute-Lafayett",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 14:00",
-      "utc_offset_hours": "-5",
-      "parameter": "PM2.5",
-      "unit": "UG/M3",
-      "value": "10.1"
-    },
-    {
-      "site_id": "181670018",
-      "site_name": "Terre Haute-Lafayett",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 14:00",
-      "utc_offset_hours": "-5",
-      "parameter": "SO2",
-      "unit": "PPB",
-      "value": "2.3"
-    },
-    {
-      "site_id": "170650002",
-      "site_name": "KNIGHT_P",
-      "agency": "Illinois EPA",
-      "observed_local": "01/01/27 15:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PM2.5",
-      "unit": "UG/M3",
-      "value": "5.7"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 15:00",
-      "utc_offset_hours": "-6",
-      "parameter": "NO2",
-      "unit": "PPB",
-      "value": "4.9"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 15:00",
-      "utc_offset_hours": "-6",
-      "parameter": "OZONE",
-      "unit": "PPB",
-      "value": "23"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 15:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PM10",
-      "unit": "UG/M3",
-      "value": "10"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 15:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PM2.5",
-      "unit": "UG/M3",
-      "value": "6.6"
-    },
-    {
-      "site_id": "181630021",
-      "site_name": "Evansville-Buena Vis",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 15:00",
-      "utc_offset_hours": "-6",
-      "parameter": "PMC",
-      "unit": "UG/M3",
-      "value": "4.3"
-    },
-    {
-      "site_id": "181670018",
-      "site_name": "Terre Haute-Lafayett",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 15:00",
-      "utc_offset_hours": "-5",
-      "parameter": "OZONE",
-      "unit": "PPB",
-      "value": "21"
-    },
-    {
-      "site_id": "181670018",
-      "site_name": "Terre Haute-Lafayett",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 15:00",
-      "utc_offset_hours": "-5",
-      "parameter": "PM2.5",
-      "unit": "UG/M3",
-      "value": "10.5"
-    },
-    {
-      "site_id": "181670018",
-      "site_name": "Terre Haute-Lafayett",
-      "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 15:00",
+      "observed_local": "01/01/27 18:00",
       "utc_offset_hours": "-5",
       "parameter": "SO2",
       "unit": "PPB",
@@ -1324,91 +1054,361 @@
       "site_id": "170650002",
       "site_name": "KNIGHT_P",
       "agency": "Illinois EPA",
-      "observed_local": "01/01/27 16:00",
+      "observed_local": "01/01/27 19:00",
       "utc_offset_hours": "-6",
       "parameter": "PM2.5",
       "unit": "UG/M3",
-      "value": "5.9"
+      "value": "7.7"
     },
     {
       "site_id": "181630021",
       "site_name": "Evansville-Buena Vis",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 16:00",
+      "observed_local": "01/01/27 19:00",
       "utc_offset_hours": "-6",
       "parameter": "NO2",
       "unit": "PPB",
-      "value": "2.3"
+      "value": "0.3"
     },
     {
       "site_id": "181630021",
       "site_name": "Evansville-Buena Vis",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 16:00",
+      "observed_local": "01/01/27 19:00",
       "utc_offset_hours": "-6",
       "parameter": "OZONE",
       "unit": "PPB",
-      "value": "26"
+      "value": "30"
     },
     {
       "site_id": "181630021",
       "site_name": "Evansville-Buena Vis",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 16:00",
+      "observed_local": "01/01/27 19:00",
       "utc_offset_hours": "-6",
       "parameter": "PM10",
       "unit": "UG/M3",
-      "value": "10"
+      "value": "12"
     },
     {
       "site_id": "181630021",
       "site_name": "Evansville-Buena Vis",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 16:00",
+      "observed_local": "01/01/27 19:00",
       "utc_offset_hours": "-6",
       "parameter": "PM2.5",
       "unit": "UG/M3",
-      "value": "6.8"
+      "value": "7.4"
     },
     {
       "site_id": "181630021",
       "site_name": "Evansville-Buena Vis",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 16:00",
+      "observed_local": "01/01/27 19:00",
       "utc_offset_hours": "-6",
       "parameter": "PMC",
       "unit": "UG/M3",
-      "value": "4"
+      "value": "5.1"
     },
     {
       "site_id": "181670018",
       "site_name": "Terre Haute-Lafayett",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 16:00",
+      "observed_local": "01/01/27 19:00",
       "utc_offset_hours": "-5",
       "parameter": "OZONE",
       "unit": "PPB",
-      "value": "23"
+      "value": "30"
     },
     {
       "site_id": "181670018",
       "site_name": "Terre Haute-Lafayett",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 16:00",
+      "observed_local": "01/01/27 19:00",
       "utc_offset_hours": "-5",
       "parameter": "PM2.5",
       "unit": "UG/M3",
-      "value": "6.1"
+      "value": "12.8"
     },
     {
       "site_id": "181670018",
       "site_name": "Terre Haute-Lafayett",
       "agency": "Indiana Dept. of Environmental Management",
-      "observed_local": "01/01/27 16:00",
+      "observed_local": "01/01/27 19:00",
       "utc_offset_hours": "-5",
       "parameter": "SO2",
       "unit": "PPB",
       "value": "2.4"
+    },
+    {
+      "site_id": "170650002",
+      "site_name": "KNIGHT_P",
+      "agency": "Illinois EPA",
+      "observed_local": "01/01/27 20:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PM2.5",
+      "unit": "UG/M3",
+      "value": "8.9"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 20:00",
+      "utc_offset_hours": "-6",
+      "parameter": "NO2",
+      "unit": "PPB",
+      "value": "0.7"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 20:00",
+      "utc_offset_hours": "-6",
+      "parameter": "OZONE",
+      "unit": "PPB",
+      "value": "30"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 20:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PM10",
+      "unit": "UG/M3",
+      "value": "12"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 20:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PM2.5",
+      "unit": "UG/M3",
+      "value": "8.2"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 20:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PMC",
+      "unit": "UG/M3",
+      "value": "4.7"
+    },
+    {
+      "site_id": "181670018",
+      "site_name": "Terre Haute-Lafayett",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 20:00",
+      "utc_offset_hours": "-5",
+      "parameter": "OZONE",
+      "unit": "PPB",
+      "value": "33"
+    },
+    {
+      "site_id": "181670018",
+      "site_name": "Terre Haute-Lafayett",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 20:00",
+      "utc_offset_hours": "-5",
+      "parameter": "PM2.5",
+      "unit": "UG/M3",
+      "value": "13"
+    },
+    {
+      "site_id": "181670018",
+      "site_name": "Terre Haute-Lafayett",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 20:00",
+      "utc_offset_hours": "-5",
+      "parameter": "SO2",
+      "unit": "PPB",
+      "value": "2.4"
+    },
+    {
+      "site_id": "170650002",
+      "site_name": "KNIGHT_P",
+      "agency": "Illinois EPA",
+      "observed_local": "01/01/27 21:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PM2.5",
+      "unit": "UG/M3",
+      "value": "9.2"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 21:00",
+      "utc_offset_hours": "-6",
+      "parameter": "NO2",
+      "unit": "PPB",
+      "value": "1.6"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 21:00",
+      "utc_offset_hours": "-6",
+      "parameter": "OZONE",
+      "unit": "PPB",
+      "value": "29"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 21:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PM10",
+      "unit": "UG/M3",
+      "value": "13"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 21:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PM2.5",
+      "unit": "UG/M3",
+      "value": "9.2"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 21:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PMC",
+      "unit": "UG/M3",
+      "value": "4.8"
+    },
+    {
+      "site_id": "181670018",
+      "site_name": "Terre Haute-Lafayett",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 21:00",
+      "utc_offset_hours": "-5",
+      "parameter": "OZONE",
+      "unit": "PPB",
+      "value": "35"
+    },
+    {
+      "site_id": "181670018",
+      "site_name": "Terre Haute-Lafayett",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 21:00",
+      "utc_offset_hours": "-5",
+      "parameter": "PM2.5",
+      "unit": "UG/M3",
+      "value": "10.7"
+    },
+    {
+      "site_id": "181670018",
+      "site_name": "Terre Haute-Lafayett",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 21:00",
+      "utc_offset_hours": "-5",
+      "parameter": "SO2",
+      "unit": "PPB",
+      "value": "2.3"
+    },
+    {
+      "site_id": "170650002",
+      "site_name": "KNIGHT_P",
+      "agency": "Illinois EPA",
+      "observed_local": "01/01/27 22:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PM2.5",
+      "unit": "UG/M3",
+      "value": "9.5"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 22:00",
+      "utc_offset_hours": "-6",
+      "parameter": "NO2",
+      "unit": "PPB",
+      "value": "3"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 22:00",
+      "utc_offset_hours": "-6",
+      "parameter": "OZONE",
+      "unit": "PPB",
+      "value": "28"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 22:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PM10",
+      "unit": "UG/M3",
+      "value": "16"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 22:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PM2.5",
+      "unit": "UG/M3",
+      "value": "11.3"
+    },
+    {
+      "site_id": "181630021",
+      "site_name": "Evansville-Buena Vis",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 22:00",
+      "utc_offset_hours": "-6",
+      "parameter": "PMC",
+      "unit": "UG/M3",
+      "value": "5.8"
+    },
+    {
+      "site_id": "181670018",
+      "site_name": "Terre Haute-Lafayett",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 22:00",
+      "utc_offset_hours": "-5",
+      "parameter": "OZONE",
+      "unit": "PPB",
+      "value": "25"
+    },
+    {
+      "site_id": "181670018",
+      "site_name": "Terre Haute-Lafayett",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 22:00",
+      "utc_offset_hours": "-5",
+      "parameter": "PM2.5",
+      "unit": "UG/M3",
+      "value": "9.9"
+    },
+    {
+      "site_id": "181670018",
+      "site_name": "Terre Haute-Lafayett",
+      "agency": "Indiana Dept. of Environmental Management",
+      "observed_local": "01/01/27 22:00",
+      "utc_offset_hours": "-5",
+      "parameter": "SO2",
+      "unit": "PPB",
+      "value": "2.2"
     }
   ],
   "uv_forecast": [
@@ -1417,77 +1417,77 @@
       "state": "IL",
       "forecast_local": "Jan/01/2027 07 AM",
       "uv_index": "0",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Jan/01/2027 08 AM",
       "uv_index": "0",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Jan/01/2027 09 AM",
       "uv_index": "0",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Jan/01/2027 10 AM",
       "uv_index": "0",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Jan/01/2027 11 AM",
       "uv_index": "1",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Jan/01/2027 12 PM",
       "uv_index": "1",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Jan/01/2027 01 PM",
       "uv_index": "1",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Jan/01/2027 02 PM",
       "uv_index": "1",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Jan/01/2027 03 PM",
       "uv_index": "0",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Jan/01/2027 04 PM",
       "uv_index": "0",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     },
     {
       "city": "Olney",
       "state": "IL",
       "forecast_local": "Jan/01/2027 05 PM",
       "uv_index": "0",
-      "collected_utc": "2027-01-01T17:28:11Z"
+      "collected_utc": "2027-01-01T23:40:21Z"
     }
   ],
   "rivers_latest": [
@@ -1496,9 +1496,9 @@
       "site_name": "EMBARRAS RIVER AT STE. MARIE, IL",
       "parameter": "00060",
       "parameter_name": "discharge_cfs",
-      "value": "539",
+      "value": "509",
       "unit": "ft3/s",
-      "observed_time": "2027-01-01T09:45:00.000-06:00",
+      "observed_time": "2027-01-01T16:45:00.000-06:00",
       "distance_km_from_olney": "23.6"
     },
     {
@@ -1506,9 +1506,9 @@
       "site_name": "EMBARRAS RIVER AT STE. MARIE, IL",
       "parameter": "00065",
       "parameter_name": "gage_height_ft",
-      "value": "3.06",
+      "value": "2.98",
       "unit": "ft",
-      "observed_time": "2027-01-01T09:45:00.000-06:00",
+      "observed_time": "2027-01-01T16:45:00.000-06:00",
       "distance_km_from_olney": "23.6"
     },
     {
@@ -1516,9 +1516,9 @@
       "site_name": "NORTH FORK EMBARRAS RIVER NEAR OBLONG, IL",
       "parameter": "00060",
       "parameter_name": "discharge_cfs",
-      "value": "22.1",
+      "value": "21.3",
       "unit": "ft3/s",
-      "observed_time": "2027-01-01T10:00:00.000-06:00",
+      "observed_time": "2027-01-01T16:00:00.000-06:00",
       "distance_km_from_olney": "33.4"
     },
     {
@@ -1526,9 +1526,9 @@
       "site_name": "NORTH FORK EMBARRAS RIVER NEAR OBLONG, IL",
       "parameter": "00065",
       "parameter_name": "gage_height_ft",
-      "value": "2.97",
+      "value": "2.95",
       "unit": "ft",
-      "observed_time": "2027-01-01T10:00:00.000-06:00",
+      "observed_time": "2027-01-01T16:00:00.000-06:00",
       "distance_km_from_olney": "33.4"
     },
     {
@@ -1536,9 +1536,9 @@
       "site_name": "EMBARRAS RIVER AT LAWRENCEVILLE, IL",
       "parameter": "00060",
       "parameter_name": "discharge_cfs",
-      "value": "744",
+      "value": "716",
       "unit": "ft3/s",
-      "observed_time": "2027-01-01T09:45:00.000-06:00",
+      "observed_time": "2027-01-01T16:45:00.000-06:00",
       "distance_km_from_olney": "36.5"
     },
     {
@@ -1546,9 +1546,9 @@
       "site_name": "EMBARRAS RIVER AT LAWRENCEVILLE, IL",
       "parameter": "00065",
       "parameter_name": "gage_height_ft",
-      "value": "18.64",
+      "value": "18.59",
       "unit": "ft",
-      "observed_time": "2027-01-01T09:45:00.000-06:00",
+      "observed_time": "2027-01-01T15:45:00.000-06:00",
       "distance_km_from_olney": "36.5"
     },
     {
@@ -1556,9 +1556,9 @@
       "site_name": "WABASH RIVER AT MT. CARMEL, IL",
       "parameter": "00060",
       "parameter_name": "discharge_cfs",
-      "value": "36900",
+      "value": "35900",
       "unit": "ft3/s",
-      "observed_time": "2027-01-01T10:45:00.000-05:00",
+      "observed_time": "2027-01-01T17:45:00.000-05:00",
       "distance_km_from_olney": "46.7"
     },
     {
@@ -1566,9 +1566,9 @@
       "site_name": "WABASH RIVER AT MT. CARMEL, IL",
       "parameter": "00065",
       "parameter_name": "gage_height_ft",
-      "value": "11.05",
+      "value": "10.81",
       "unit": "ft",
-      "observed_time": "2027-01-01T10:45:00.000-05:00",
+      "observed_time": "2027-01-01T17:45:00.000-05:00",
       "distance_km_from_olney": "46.7"
     },
     {
@@ -1576,9 +1576,9 @@
       "site_name": "BONPAS CREEK AT BROWNS, IL",
       "parameter": "00060",
       "parameter_name": "discharge_cfs",
-      "value": "98.0",
+      "value": "93.7",
       "unit": "ft3/s",
-      "observed_time": "2027-01-01T09:45:00.000-06:00",
+      "observed_time": "2027-01-01T16:45:00.000-06:00",
       "distance_km_from_olney": "39.4"
     },
     {
@@ -1586,9 +1586,9 @@
       "site_name": "BONPAS CREEK AT BROWNS, IL",
       "parameter": "00065",
       "parameter_name": "gage_height_ft",
-      "value": "3.11",
+      "value": "3.05",
       "unit": "ft",
-      "observed_time": "2027-01-01T09:45:00.000-06:00",
+      "observed_time": "2027-01-01T16:45:00.000-06:00",
       "distance_km_from_olney": "39.4"
     },
     {
@@ -1596,9 +1596,9 @@
       "site_name": "LITTLE WABASH RIVER BELOW CLAY CITY, IL",
       "parameter": "00060",
       "parameter_name": "discharge_cfs",
-      "value": "177",
+      "value": "168",
       "unit": "ft3/s",
-      "observed_time": "2027-01-01T09:30:00.000-06:00",
+      "observed_time": "2027-01-01T16:30:00.000-06:00",
       "distance_km_from_olney": "21.3"
     },
     {
@@ -1606,9 +1606,9 @@
       "site_name": "LITTLE WABASH RIVER BELOW CLAY CITY, IL",
       "parameter": "00065",
       "parameter_name": "gage_height_ft",
-      "value": "6.11",
+      "value": "6.01",
       "unit": "ft",
-      "observed_time": "2027-01-01T09:30:00.000-06:00",
+      "observed_time": "2027-01-01T16:30:00.000-06:00",
       "distance_km_from_olney": "21.3"
     },
     {
@@ -1616,9 +1616,9 @@
       "site_name": "LITTLE WABASH RIVER NEAR GOLDEN GATE, IL",
       "parameter": "00065",
       "parameter_name": "gage_height_ft",
-      "value": "8.21",
+      "value": "7.84",
       "unit": "ft",
-      "observed_time": "2027-01-01T09:30:00.000-06:00",
+      "observed_time": "2027-01-01T16:30:00.000-06:00",
       "distance_km_from_olney": "41.9"
     },
     {
@@ -1626,9 +1626,9 @@
       "site_name": "SKILLET FORK AT WAYNE CITY, IL",
       "parameter": "00060",
       "parameter_name": "discharge_cfs",
-      "value": "32.7",
+      "value": "31.3",
       "unit": "ft3/s",
-      "observed_time": "2027-01-01T09:00:00.000-06:00",
+      "observed_time": "2027-01-01T16:00:00.000-06:00",
       "distance_km_from_olney": "59.8"
     },
     {
@@ -1636,9 +1636,9 @@
       "site_name": "SKILLET FORK AT WAYNE CITY, IL",
       "parameter": "00065",
       "parameter_name": "gage_height_ft",
-      "value": "5.28",
+      "value": "5.27",
       "unit": "ft",
-      "observed_time": "2027-01-01T10:00:00.000-06:00",
+      "observed_time": "2027-01-01T16:00:00.000-06:00",
       "distance_km_from_olney": "59.8"
     }
   ],
@@ -5552,100 +5552,46 @@
   ],
   "spray_screening": [
     {
-      "start": "2027-01-01T11:00:00-06:00",
-      "temperature_f": 48,
-      "wind_mph": 5.0,
-      "relative_humidity_pct": 65,
-      "precip_probability_pct": 0,
-      "screening": "within screening range",
-      "notes": ""
-    },
-    {
-      "start": "2027-01-01T12:00:00-06:00",
-      "temperature_f": 49,
-      "wind_mph": 6.0,
-      "relative_humidity_pct": 66,
-      "precip_probability_pct": 0,
-      "screening": "within screening range",
-      "notes": ""
-    },
-    {
-      "start": "2027-01-01T13:00:00-06:00",
-      "temperature_f": 51,
-      "wind_mph": 5.0,
-      "relative_humidity_pct": 63,
-      "precip_probability_pct": 0,
-      "screening": "within screening range",
-      "notes": ""
-    },
-    {
-      "start": "2027-01-01T14:00:00-06:00",
-      "temperature_f": 52,
-      "wind_mph": 5.0,
-      "relative_humidity_pct": 61,
-      "precip_probability_pct": 0,
-      "screening": "within screening range",
-      "notes": ""
-    },
-    {
-      "start": "2027-01-01T15:00:00-06:00",
-      "temperature_f": 52,
-      "wind_mph": 3.0,
-      "relative_humidity_pct": 62,
-      "precip_probability_pct": 0,
-      "screening": "within screening range",
-      "notes": ""
-    },
-    {
-      "start": "2027-01-01T16:00:00-06:00",
+      "start": "2027-01-01T17:00:00-06:00",
       "temperature_f": 50,
       "wind_mph": 2.0,
-      "relative_humidity_pct": 68,
-      "precip_probability_pct": 0,
-      "screening": "outside screening range",
-      "notes": "wind under 3 mph"
-    },
-    {
-      "start": "2027-01-01T17:00:00-06:00",
-      "temperature_f": 46,
-      "wind_mph": 1.0,
-      "relative_humidity_pct": 83,
+      "relative_humidity_pct": 71,
       "precip_probability_pct": 0,
       "screening": "outside screening range",
       "notes": "wind under 3 mph"
     },
     {
       "start": "2027-01-01T18:00:00-06:00",
-      "temperature_f": 45,
+      "temperature_f": 49,
       "wind_mph": 1.0,
-      "relative_humidity_pct": 82,
+      "relative_humidity_pct": 71,
       "precip_probability_pct": 0,
       "screening": "outside screening range",
       "notes": "wind under 3 mph"
     },
     {
       "start": "2027-01-01T19:00:00-06:00",
-      "temperature_f": 42,
-      "wind_mph": 0.0,
-      "relative_humidity_pct": 89,
+      "temperature_f": 48,
+      "wind_mph": 1.0,
+      "relative_humidity_pct": 71,
       "precip_probability_pct": 0,
       "screening": "outside screening range",
       "notes": "wind under 3 mph"
     },
     {
       "start": "2027-01-01T20:00:00-06:00",
-      "temperature_f": 41,
-      "wind_mph": 0.0,
-      "relative_humidity_pct": 89,
+      "temperature_f": 47,
+      "wind_mph": 2.0,
+      "relative_humidity_pct": 71,
       "precip_probability_pct": 0,
       "screening": "outside screening range",
       "notes": "wind under 3 mph"
     },
     {
       "start": "2027-01-01T21:00:00-06:00",
-      "temperature_f": 41,
-      "wind_mph": 0.0,
-      "relative_humidity_pct": 89,
+      "temperature_f": 45,
+      "wind_mph": 2.0,
+      "relative_humidity_pct": 78,
       "precip_probability_pct": 0,
       "screening": "outside screening range",
       "notes": "wind under 3 mph"
@@ -5653,7 +5599,7 @@
     {
       "start": "2027-01-01T22:00:00-06:00",
       "temperature_f": 41,
-      "wind_mph": 0.0,
+      "wind_mph": 1.0,
       "relative_humidity_pct": 89,
       "precip_probability_pct": 0,
       "screening": "outside screening range",
@@ -5663,7 +5609,7 @@
       "start": "2027-01-01T23:00:00-06:00",
       "temperature_f": 41,
       "wind_mph": 0.0,
-      "relative_humidity_pct": 92,
+      "relative_humidity_pct": 93,
       "precip_probability_pct": 0,
       "screening": "outside screening range",
       "notes": "wind under 3 mph"
@@ -5671,32 +5617,14 @@
     {
       "start": "2027-01-02T00:00:00-06:00",
       "temperature_f": 41,
-      "wind_mph": 0.0,
-      "relative_humidity_pct": 92,
+      "wind_mph": 1.0,
+      "relative_humidity_pct": 93,
       "precip_probability_pct": 0,
       "screening": "outside screening range",
       "notes": "wind under 3 mph"
     },
     {
       "start": "2027-01-02T01:00:00-06:00",
-      "temperature_f": 39,
-      "wind_mph": 0.0,
-      "relative_humidity_pct": 100,
-      "precip_probability_pct": 0,
-      "screening": "outside screening range",
-      "notes": "wind under 3 mph"
-    },
-    {
-      "start": "2027-01-02T02:00:00-06:00",
-      "temperature_f": 39,
-      "wind_mph": 1.0,
-      "relative_humidity_pct": 100,
-      "precip_probability_pct": 0,
-      "screening": "outside screening range",
-      "notes": "wind under 3 mph"
-    },
-    {
-      "start": "2027-01-02T03:00:00-06:00",
       "temperature_f": 39,
       "wind_mph": 2.0,
       "relative_humidity_pct": 100,
@@ -5705,9 +5633,27 @@
       "notes": "wind under 3 mph"
     },
     {
-      "start": "2027-01-02T04:00:00-06:00",
+      "start": "2027-01-02T02:00:00-06:00",
       "temperature_f": 39,
       "wind_mph": 3.0,
+      "relative_humidity_pct": 100,
+      "precip_probability_pct": 0,
+      "screening": "within screening range",
+      "notes": ""
+    },
+    {
+      "start": "2027-01-02T03:00:00-06:00",
+      "temperature_f": 39,
+      "wind_mph": 5.0,
+      "relative_humidity_pct": 100,
+      "precip_probability_pct": 0,
+      "screening": "within screening range",
+      "notes": ""
+    },
+    {
+      "start": "2027-01-02T04:00:00-06:00",
+      "temperature_f": 39,
+      "wind_mph": 6.0,
       "relative_humidity_pct": 96,
       "precip_probability_pct": 0,
       "screening": "within screening range",
@@ -5716,7 +5662,7 @@
     {
       "start": "2027-01-02T05:00:00-06:00",
       "temperature_f": 39,
-      "wind_mph": 5.0,
+      "wind_mph": 8.0,
       "relative_humidity_pct": 96,
       "precip_probability_pct": 0,
       "screening": "within screening range",
@@ -5753,7 +5699,7 @@
       "start": "2027-01-02T09:00:00-06:00",
       "temperature_f": 41,
       "wind_mph": 8.0,
-      "relative_humidity_pct": 92,
+      "relative_humidity_pct": 93,
       "precip_probability_pct": 0,
       "screening": "within screening range",
       "notes": ""
@@ -5886,318 +5832,372 @@
     },
     {
       "start": "2027-01-03T00:00:00-06:00",
-      "temperature_f": 38,
+      "temperature_f": 36,
       "wind_mph": 8.0,
       "relative_humidity_pct": 82,
-      "precip_probability_pct": 4,
+      "precip_probability_pct": 0,
       "screening": "within screening range",
       "notes": ""
     },
     {
       "start": "2027-01-03T01:00:00-06:00",
-      "temperature_f": 37,
-      "wind_mph": 9.0,
+      "temperature_f": 35,
+      "wind_mph": 8.0,
       "relative_humidity_pct": 85,
-      "precip_probability_pct": 4,
+      "precip_probability_pct": 0,
       "screening": "within screening range",
       "notes": ""
     },
     {
       "start": "2027-01-03T02:00:00-06:00",
-      "temperature_f": 37,
+      "temperature_f": 35,
       "wind_mph": 9.0,
-      "relative_humidity_pct": 85,
-      "precip_probability_pct": 4,
+      "relative_humidity_pct": 82,
+      "precip_probability_pct": 0,
       "screening": "within screening range",
       "notes": ""
     },
     {
       "start": "2027-01-03T03:00:00-06:00",
-      "temperature_f": 36,
-      "wind_mph": 10.0,
-      "relative_humidity_pct": 89,
-      "precip_probability_pct": 4,
+      "temperature_f": 34,
+      "wind_mph": 9.0,
+      "relative_humidity_pct": 85,
+      "precip_probability_pct": 0,
       "screening": "within screening range",
       "notes": ""
     },
     {
       "start": "2027-01-03T04:00:00-06:00",
-      "temperature_f": 36,
+      "temperature_f": 34,
       "wind_mph": 10.0,
-      "relative_humidity_pct": 89,
-      "precip_probability_pct": 4,
+      "relative_humidity_pct": 85,
+      "precip_probability_pct": 0,
       "screening": "within screening range",
       "notes": ""
     },
     {
       "start": "2027-01-03T05:00:00-06:00",
-      "temperature_f": 36,
-      "wind_mph": 12.0,
+      "temperature_f": 34,
+      "wind_mph": 10.0,
       "relative_humidity_pct": 85,
-      "precip_probability_pct": 4,
-      "screening": "outside screening range",
-      "notes": "wind over 10 mph"
+      "precip_probability_pct": 3,
+      "screening": "within screening range",
+      "notes": ""
     },
     {
       "start": "2027-01-03T06:00:00-06:00",
-      "temperature_f": 36,
+      "temperature_f": 34,
       "wind_mph": 12.0,
       "relative_humidity_pct": 85,
-      "precip_probability_pct": 14,
+      "precip_probability_pct": 6,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T07:00:00-06:00",
-      "temperature_f": 37,
-      "wind_mph": 12.0,
+      "temperature_f": 34,
+      "wind_mph": 13.0,
       "relative_humidity_pct": 85,
-      "precip_probability_pct": 14,
+      "precip_probability_pct": 6,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T08:00:00-06:00",
-      "temperature_f": 39,
+      "temperature_f": 35,
       "wind_mph": 13.0,
-      "relative_humidity_pct": 82,
-      "precip_probability_pct": 14,
+      "relative_humidity_pct": 85,
+      "precip_probability_pct": 6,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T09:00:00-06:00",
-      "temperature_f": 40,
+      "temperature_f": 37,
       "wind_mph": 13.0,
       "relative_humidity_pct": 82,
-      "precip_probability_pct": 14,
+      "precip_probability_pct": 6,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T10:00:00-06:00",
-      "temperature_f": 42,
+      "temperature_f": 39,
       "wind_mph": 13.0,
       "relative_humidity_pct": 79,
-      "precip_probability_pct": 14,
+      "precip_probability_pct": 6,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T11:00:00-06:00",
-      "temperature_f": 44,
-      "wind_mph": 13.0,
-      "relative_humidity_pct": 76,
-      "precip_probability_pct": 14,
+      "temperature_f": 42,
+      "wind_mph": 14.0,
+      "relative_humidity_pct": 73,
+      "precip_probability_pct": 6,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T12:00:00-06:00",
-      "temperature_f": 46,
-      "wind_mph": 13.0,
-      "relative_humidity_pct": 73,
-      "precip_probability_pct": 9,
+      "temperature_f": 44,
+      "wind_mph": 14.0,
+      "relative_humidity_pct": 70,
+      "precip_probability_pct": 8,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T13:00:00-06:00",
-      "temperature_f": 47,
-      "wind_mph": 13.0,
-      "relative_humidity_pct": 74,
-      "precip_probability_pct": 9,
+      "temperature_f": 46,
+      "wind_mph": 14.0,
+      "relative_humidity_pct": 68,
+      "precip_probability_pct": 8,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T14:00:00-06:00",
-      "temperature_f": 48,
-      "wind_mph": 12.0,
-      "relative_humidity_pct": 74,
-      "precip_probability_pct": 9,
+      "temperature_f": 47,
+      "wind_mph": 13.0,
+      "relative_humidity_pct": 71,
+      "precip_probability_pct": 8,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T15:00:00-06:00",
-      "temperature_f": 50,
-      "wind_mph": 12.0,
+      "temperature_f": 48,
+      "wind_mph": 13.0,
       "relative_humidity_pct": 71,
-      "precip_probability_pct": 9,
+      "precip_probability_pct": 8,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T16:00:00-06:00",
-      "temperature_f": 50,
-      "wind_mph": 13.0,
-      "relative_humidity_pct": 74,
-      "precip_probability_pct": 9,
+      "temperature_f": 49,
+      "wind_mph": 14.0,
+      "relative_humidity_pct": 68,
+      "precip_probability_pct": 8,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T17:00:00-06:00",
-      "temperature_f": 51,
+      "temperature_f": 49,
       "wind_mph": 14.0,
+      "relative_humidity_pct": 68,
+      "precip_probability_pct": 8,
+      "screening": "outside screening range",
+      "notes": "wind over 10 mph"
+    },
+    {
+      "start": "2027-01-03T18:00:00-06:00",
+      "temperature_f": 49,
+      "wind_mph": 15.0,
+      "relative_humidity_pct": 68,
+      "precip_probability_pct": 9,
+      "screening": "outside screening range",
+      "notes": "wind over 10 mph"
+    },
+    {
+      "start": "2027-01-03T19:00:00-06:00",
+      "temperature_f": 49,
+      "wind_mph": 15.0,
+      "relative_humidity_pct": 68,
+      "precip_probability_pct": 9,
+      "screening": "outside screening range",
+      "notes": "wind over 10 mph"
+    },
+    {
+      "start": "2027-01-03T20:00:00-06:00",
+      "temperature_f": 48,
+      "wind_mph": 15.0,
       "relative_humidity_pct": 71,
       "precip_probability_pct": 9,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
-      "start": "2027-01-03T18:00:00-06:00",
-      "temperature_f": 51,
+      "start": "2027-01-03T21:00:00-06:00",
+      "temperature_f": 48,
       "wind_mph": 15.0,
       "relative_humidity_pct": 71,
-      "precip_probability_pct": 12,
-      "screening": "outside screening range",
-      "notes": "wind over 10 mph"
-    },
-    {
-      "start": "2027-01-03T19:00:00-06:00",
-      "temperature_f": 51,
-      "wind_mph": 16.0,
-      "relative_humidity_pct": 71,
-      "precip_probability_pct": 12,
-      "screening": "outside screening range",
-      "notes": "wind over 10 mph"
-    },
-    {
-      "start": "2027-01-03T20:00:00-06:00",
-      "temperature_f": 50,
-      "wind_mph": 17.0,
-      "relative_humidity_pct": 71,
-      "precip_probability_pct": 12,
-      "screening": "outside screening range",
-      "notes": "wind over 10 mph"
-    },
-    {
-      "start": "2027-01-03T21:00:00-06:00",
-      "temperature_f": 49,
-      "wind_mph": 17.0,
-      "relative_humidity_pct": 74,
-      "precip_probability_pct": 12,
+      "precip_probability_pct": 9,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T22:00:00-06:00",
       "temperature_f": 48,
-      "wind_mph": 16.0,
-      "relative_humidity_pct": 77,
-      "precip_probability_pct": 12,
+      "wind_mph": 15.0,
+      "relative_humidity_pct": 74,
+      "precip_probability_pct": 9,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-03T23:00:00-06:00",
       "temperature_f": 48,
-      "wind_mph": 16.0,
-      "relative_humidity_pct": 80,
-      "precip_probability_pct": 12,
+      "wind_mph": 14.0,
+      "relative_humidity_pct": 74,
+      "precip_probability_pct": 9,
       "screening": "outside screening range",
       "notes": "wind over 10 mph"
     },
     {
       "start": "2027-01-04T00:00:00-06:00",
       "temperature_f": 47,
-      "wind_mph": 15.0,
-      "relative_humidity_pct": 83,
-      "precip_probability_pct": 88,
+      "wind_mph": 14.0,
+      "relative_humidity_pct": 79,
+      "precip_probability_pct": 86,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
     },
     {
       "start": "2027-01-04T01:00:00-06:00",
-      "temperature_f": 46,
-      "wind_mph": 15.0,
-      "relative_humidity_pct": 86,
-      "precip_probability_pct": 88,
+      "temperature_f": 47,
+      "wind_mph": 14.0,
+      "relative_humidity_pct": 83,
+      "precip_probability_pct": 86,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
     },
     {
       "start": "2027-01-04T02:00:00-06:00",
-      "temperature_f": 45,
-      "wind_mph": 16.0,
-      "relative_humidity_pct": 93,
-      "precip_probability_pct": 88,
+      "temperature_f": 46,
+      "wind_mph": 15.0,
+      "relative_humidity_pct": 86,
+      "precip_probability_pct": 86,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
     },
     {
       "start": "2027-01-04T03:00:00-06:00",
       "temperature_f": 45,
-      "wind_mph": 17.0,
+      "wind_mph": 16.0,
       "relative_humidity_pct": 93,
-      "precip_probability_pct": 88,
+      "precip_probability_pct": 86,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
     },
     {
       "start": "2027-01-04T04:00:00-06:00",
       "temperature_f": 45,
-      "wind_mph": 18.0,
+      "wind_mph": 16.0,
       "relative_humidity_pct": 93,
-      "precip_probability_pct": 88,
+      "precip_probability_pct": 86,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
     },
     {
       "start": "2027-01-04T05:00:00-06:00",
       "temperature_f": 45,
-      "wind_mph": 18.0,
+      "wind_mph": 17.0,
       "relative_humidity_pct": 96,
-      "precip_probability_pct": 88,
+      "precip_probability_pct": 86,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
     },
     {
       "start": "2027-01-04T06:00:00-06:00",
       "temperature_f": 46,
-      "wind_mph": 20.0,
+      "wind_mph": 17.0,
       "relative_humidity_pct": 93,
-      "precip_probability_pct": 81,
+      "precip_probability_pct": 74,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
     },
     {
       "start": "2027-01-04T07:00:00-06:00",
       "temperature_f": 46,
-      "wind_mph": 20.0,
+      "wind_mph": 17.0,
       "relative_humidity_pct": 96,
-      "precip_probability_pct": 81,
+      "precip_probability_pct": 74,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
     },
     {
       "start": "2027-01-04T08:00:00-06:00",
       "temperature_f": 47,
-      "wind_mph": 20.0,
+      "wind_mph": 17.0,
       "relative_humidity_pct": 93,
-      "precip_probability_pct": 81,
+      "precip_probability_pct": 74,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
     },
     {
       "start": "2027-01-04T09:00:00-06:00",
       "temperature_f": 48,
-      "wind_mph": 20.0,
+      "wind_mph": 17.0,
       "relative_humidity_pct": 93,
-      "precip_probability_pct": 81,
+      "precip_probability_pct": 74,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
     },
     {
       "start": "2027-01-04T10:00:00-06:00",
       "temperature_f": 49,
-      "wind_mph": 20.0,
+      "wind_mph": 17.0,
       "relative_humidity_pct": 89,
-      "precip_probability_pct": 81,
+      "precip_probability_pct": 74,
       "screening": "outside screening range",
       "notes": "wind over 10 mph; precipitation chance 30% or higher"
+    },
+    {
+      "start": "2027-01-04T11:00:00-06:00",
+      "temperature_f": 50,
+      "wind_mph": 17.0,
+      "relative_humidity_pct": 89,
+      "precip_probability_pct": 74,
+      "screening": "outside screening range",
+      "notes": "wind over 10 mph; precipitation chance 30% or higher"
+    },
+    {
+      "start": "2027-01-04T12:00:00-06:00",
+      "temperature_f": 51,
+      "wind_mph": 16.0,
+      "relative_humidity_pct": 86,
+      "precip_probability_pct": 29,
+      "screening": "outside screening range",
+      "notes": "wind over 10 mph"
+    },
+    {
+      "start": "2027-01-04T13:00:00-06:00",
+      "temperature_f": 52,
+      "wind_mph": 15.0,
+      "relative_humidity_pct": 83,
+      "precip_probability_pct": 29,
+      "screening": "outside screening range",
+      "notes": "wind over 10 mph"
+    },
+    {
+      "start": "2027-01-04T14:00:00-06:00",
+      "temperature_f": 53,
+      "wind_mph": 14.0,
+      "relative_humidity_pct": 80,
+      "precip_probability_pct": 29,
+      "screening": "outside screening range",
+      "notes": "wind over 10 mph"
+    },
+    {
+      "start": "2027-01-04T15:00:00-06:00",
+      "temperature_f": 53,
+      "wind_mph": 13.0,
+      "relative_humidity_pct": 80,
+      "precip_probability_pct": 29,
+      "screening": "outside screening range",
+      "notes": "wind over 10 mph"
+    },
+    {
+      "start": "2027-01-04T16:00:00-06:00",
+      "temperature_f": 52,
+      "wind_mph": 13.0,
+      "relative_humidity_pct": 80,
+      "precip_probability_pct": 29,
+      "screening": "outside screening range",
+      "notes": "wind over 10 mph"
     }
   ],
   "storm_reports_today": [],
@@ -6205,23 +6205,23 @@
     {
       "date": "2027-01-01",
       "source_station": "KOLY Olney-Noble Airport",
-      "tmax_f": "49.3",
+      "tmax_f": "54.5",
       "tmin_f": "35",
-      "gdd_corn_50_86": "0",
+      "gdd_corn_50_86": "2.2",
       "gdd_base50": "0",
-      "gdd_base40": "2.1",
-      "cumulative_gdd_corn_calendar_year": "0"
+      "gdd_base40": "4.8",
+      "cumulative_gdd_corn_calendar_year": "2.2"
     }
   ],
   "gdd_latest": {
     "date": "2027-01-01",
     "source_station": "KOLY Olney-Noble Airport",
-    "tmax_f": "49.3",
+    "tmax_f": "54.5",
     "tmin_f": "35",
-    "gdd_corn_50_86": "0",
+    "gdd_corn_50_86": "2.2",
     "gdd_base50": "0",
-    "gdd_base40": "2.1",
-    "cumulative_gdd_corn_calendar_year": "0"
+    "gdd_base40": "4.8",
+    "cumulative_gdd_corn_calendar_year": "2.2"
   },
   "stations": [
     {
@@ -6448,13 +6448,13 @@
   "status": {
     "current_observation": {
       "ok": true,
-      "detail": "2027-01-01T16:35:00+00:00",
+      "detail": "2027-01-01T22:55:00+00:00",
       "rows": 1
     },
     "observations_hourly": {
       "ok": true,
-      "detail": "2001-07-17T19:22:00Z to 2027-01-01T17:15:00Z",
-      "rows": 639542
+      "detail": "2001-07-17T19:22:00Z to 2027-01-01T23:15:00Z",
+      "rows": 639560
     },
     "climate_daily_olney_2s": {
       "ok": true,
@@ -6488,8 +6488,8 @@
     },
     "air_quality_hourly": {
       "ok": true,
-      "detail": "35 hourly files read, 3680 rows",
-      "rows": 3680
+      "detail": "35 hourly files read, 3734 rows",
+      "rows": 3734
     },
     "uv_hourly_forecast": {
       "ok": true,
