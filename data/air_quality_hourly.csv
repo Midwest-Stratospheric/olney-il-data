@@ -3525,3 +3525,77 @@ site_id,site_name,agency,observed_local,utc_offset_hours,parameter,unit,value
 181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,12/31/26 23:00,-5,OZONE,PPB,25
 181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,12/31/26 23:00,-5,PM2.5,UG/M3,7.2
 181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,12/31/26 23:00,-5,SO2,PPB,2
+170650002,KNIGHT_P,Illinois EPA,01/01/27 00:00,-6,PM2.5,UG/M3,5.9
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 00:00,-6,NO2,PPB,18
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 00:00,-6,OZONE,PPB,7
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 00:00,-6,PM10,UG/M3,20
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 00:00,-6,PM2.5,UG/M3,13.1
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 00:00,-6,PMC,UG/M3,8.5
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 00:00,-6,SO2,PPB,15.4
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 00:00,-5,OZONE,PPB,25
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 00:00,-5,PM2.5,UG/M3,8
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 00:00,-5,SO2,PPB,2
+170650002,KNIGHT_P,Illinois EPA,01/01/27 01:00,-6,PM2.5,UG/M3,5.6
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 01:00,-6,NO2,PPB,10.8
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 01:00,-6,OZONE,PPB,17
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 01:00,-6,PM10,UG/M3,21
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 01:00,-6,PM2.5,UG/M3,14.4
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 01:00,-6,PMC,UG/M3,8.9
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 01:00,-6,SO2,PPB,1.7
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 01:00,-5,OZONE,PPB,23
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 01:00,-5,PM2.5,UG/M3,7.4
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 01:00,-5,SO2,PPB,2.1
+170650002,KNIGHT_P,Illinois EPA,01/01/27 02:00,-6,PM2.5,UG/M3,6.1
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 02:00,-6,NO2,PPB,6.3
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 02:00,-6,OZONE,PPB,23
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 02:00,-6,PM10,UG/M3,16
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 02:00,-6,PM2.5,UG/M3,9.4
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 02:00,-6,PMC,UG/M3,8.2
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 02:00,-6,SO2,PPB,3
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 02:00,-5,OZONE,PPB,20
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 02:00,-5,PM2.5,UG/M3,13.2
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 02:00,-5,SO2,PPB,2.2
+170650002,KNIGHT_P,Illinois EPA,01/01/27 03:00,-6,PM2.5,UG/M3,6.5
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 03:00,-6,NO2,PPB,3.1
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 03:00,-6,OZONE,PPB,26
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 03:00,-6,PM10,UG/M3,11
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 03:00,-6,PM2.5,UG/M3,6.8
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 03:00,-6,PMC,UG/M3,5.2
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 03:00,-5,OZONE,PPB,25
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 03:00,-5,PM2.5,UG/M3,11.5
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 03:00,-5,SO2,PPB,2.2
+170650002,KNIGHT_P,Illinois EPA,01/01/27 04:00,-6,PM2.5,UG/M3,6.3
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 04:00,-6,NO2,PPB,2.7
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 04:00,-6,OZONE,PPB,27
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 04:00,-6,PM10,UG/M3,10
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 04:00,-6,PM2.5,UG/M3,6.3
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 04:00,-6,PMC,UG/M3,4.6
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 04:00,-5,OZONE,PPB,27
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 04:00,-5,PM2.5,UG/M3,15.2
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 04:00,-5,SO2,PPB,2.2
+170650002,KNIGHT_P,Illinois EPA,01/01/27 05:00,-6,PM2.5,UG/M3,6.3
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 05:00,-6,NO2,PPB,6.9
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 05:00,-6,OZONE,PPB,17
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 05:00,-6,PM10,UG/M3,11
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 05:00,-6,PM2.5,UG/M3,6.9
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 05:00,-6,PMC,UG/M3,5.8
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 05:00,-5,OZONE,PPB,25
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 05:00,-5,PM2.5,UG/M3,6.7
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 05:00,-5,SO2,PPB,2.2
+170650002,KNIGHT_P,Illinois EPA,01/01/27 06:00,-6,PM2.5,UG/M3,5
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 06:00,-6,OZONE,PPB,9
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 06:00,-6,PM10,UG/M3,13
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 06:00,-6,PM2.5,UG/M3,8.2
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 06:00,-6,PMC,UG/M3,6.2
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 06:00,-5,OZONE,PPB,25
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 06:00,-5,PM2.5,UG/M3,6
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 06:00,-5,SO2,PPB,2.3
+170650002,KNIGHT_P,Illinois EPA,01/01/27 07:00,-6,PM2.5,UG/M3,4.7
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 07:00,-6,NO2,PPB,15.7
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 07:00,-6,OZONE,PPB,3
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 07:00,-6,PM10,UG/M3,20
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 07:00,-6,PM2.5,UG/M3,14.4
+181630021,Evansville-Buena Vis,Indiana Dept. of Environmental Management,01/01/27 07:00,-6,PMC,UG/M3,7.7
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 07:00,-5,OZONE,PPB,23
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 07:00,-5,PM2.5,UG/M3,12
+181670018,Terre Haute-Lafayett,Indiana Dept. of Environmental Management,01/01/27 07:00,-5,SO2,PPB,2.2
