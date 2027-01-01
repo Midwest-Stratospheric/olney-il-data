@@ -18,21 +18,21 @@
     {
       "name": "Saturday Night",
       "start": "2027-01-02T18:00:00-06:00",
-      "low_f": 38,
+      "low_f": 39,
       "risk": "none",
       "short_forecast": "Mostly Cloudy"
     },
     {
       "name": "Sunday Night",
       "start": "2027-01-03T18:00:00-06:00",
-      "low_f": 45,
+      "low_f": 47,
       "risk": "none",
       "short_forecast": "Light Rain"
     },
     {
       "name": "Monday Night",
       "start": "2027-01-04T18:00:00-06:00",
-      "low_f": 44,
+      "low_f": 45,
       "risk": "none",
       "short_forecast": "Chance Light Rain"
     },
@@ -46,9 +46,9 @@
     {
       "name": "Wednesday Night",
       "start": "2027-01-06T18:00:00-06:00",
-      "low_f": 38,
+      "low_f": 40,
       "risk": "none",
-      "short_forecast": "Slight Chance Light Rain"
+      "short_forecast": "Slight Chance Light Rain then Mostly Cloudy"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-31T18:49:26Z",
+  "generated_utc": "2027-01-01T00:39:43Z",
   "sources": {
     "current_observation": {
       "ok": true,
-      "detail": "2026-12-31T17:35:00+00:00",
+      "detail": "2026-12-31T23:35:00+00:00",
       "rows": 1
     },
     "observations_hourly": {
       "ok": true,
-      "detail": "2001-07-17T19:22:00Z to 2026-12-31T18:35:00Z",
-      "rows": 639474
+      "detail": "2001-07-17T19:22:00Z to 2027-01-01T00:15:00Z",
+      "rows": 639491
     },
     "climate_daily_olney_2s": {
       "ok": true,
@@ -43,13 +43,13 @@
     },
     "air_quality_hourly": {
       "ok": true,
-      "detail": "35 hourly files read, 3467 rows",
-      "rows": 3467
+      "detail": "35 hourly files read, 3526 rows",
+      "rows": 3526
     },
     "uv_hourly_forecast": {
-      "ok": true,
-      "detail": "11 hours in latest forecast",
-      "rows": 22
+      "ok": false,
+      "detail": "HTTPError: HTTP Error 404: NOT FOUND",
+      "rows": null
     },
     "rivers": {
       "ok": true,
@@ -68,8 +68,8 @@
     },
     "upper_air_soundings": {
       "ok": true,
-      "detail": "16 soundings, latest 2026-12-31T00:00Z",
-      "rows": 16
+      "detail": "18 soundings, latest 2027-01-01T00:00Z",
+      "rows": 18
     },
     "forecast": {
       "ok": true,
