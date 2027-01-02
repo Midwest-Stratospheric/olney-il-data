@@ -4,12 +4,12 @@
     "station_id": "US1ILRC0006",
     "last_7_days": {
       "total_in": 0.15,
-      "days_with_data": 4,
+      "days_with_data": 3,
       "last_date": "2026-12-28"
     },
     "last_30_days": {
       "total_in": 3.22,
-      "days_with_data": 26,
+      "days_with_data": 25,
       "last_date": "2026-12-28"
     },
     "year_to_date": {
